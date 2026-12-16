@@ -48,14 +48,90 @@
 .console-hint{font-size:11px;color:#a5b7ca;line-height:1.7;margin:15px 0 0}
 @media(max-width:760px){.console-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.console-card{min-height:220px}.console-card img{height:150px}.console-game-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.console-grid{gap:10px}.console-card{min-height:190px}.console-card img{height:125px;padding:9px}.console-card span{font-size:13px;padding:10px 10px 2px}.console-card small{padding:0 10px 11px;font-size:8px}}
+
+/* ===== RETROPORTS CONSOLE UI — PS5-inspired ===== */
+:root{--rp-bg:#05080e;--rp-panel:#101722;--rp-line:#ffffff24;--rp-blue:#8ecbff;--rp-glow:#56aaff}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{background:#05080e;color:#f5f7fb;font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 78% 14%,#17395d66,transparent 42%),radial-gradient(ellipse at 10% 70%,#13243a55,transparent 40%),linear-gradient(140deg,#05080e,#0b1422 58%,#05080e)}
+.top{height:72px;padding:0 4.2%;background:#070b12c9;border-bottom:1px solid #ffffff16;backdrop-filter:blur(24px)}
+.brand{font-size:18px;letter-spacing:2px}.brand b{color:#8ecbff}.brand small{font-size:8px;letter-spacing:3px}
+.top nav{gap:28px}.top nav a{font-size:11px;letter-spacing:.7px;text-transform:uppercase;color:#c5d0df}.top nav a:hover{color:#fff}
+.top>a:last-child{border:1px solid #ffffff30;padding:9px 14px;border-radius:20px;font-size:10px;text-decoration:none}
+.wrap{max-width:1500px;padding:0 4.2%}
+.hero{min-height:510px;padding:68px 5.5% 54px;margin:22px 0 30px;position:relative;display:flex;align-items:center;overflow:hidden;border:1px solid #ffffff1c;border-radius:22px;background:radial-gradient(ellipse at 75% 50%,#23517d99,transparent 42%),linear-gradient(100deg,#0a1422 5%,#12263b 55%,#07101c);box-shadow:0 25px 90px #0008}
+.hero:after{content:"RP";position:absolute;right:8%;top:50%;transform:translateY(-50%) rotate(-12deg);font-size:clamp(180px,28vw,390px);font-weight:900;letter-spacing:-35px;color:#b7ddff0b;text-shadow:0 0 80px #64b8ff1a;pointer-events:none}
+.hero>div:first-child{position:relative;z-index:1;max-width:650px}
+.hero .eyebrow{color:#9bd4ff;font-size:10px}
+.hero h1{font-size:clamp(48px,6vw,78px);line-height:.98;letter-spacing:-4px;margin:20px 0}
+.hero h1 span{color:#9bd4ff;text-shadow:0 0 35px #56aaff55}
+.hero p{color:#c4d0df;max-width:560px;font-size:14px}
+.hero .art{position:absolute;right:6%;width:38%;height:80%;border:0;background:radial-gradient(ellipse,#4c9de044,transparent 65%);box-shadow:none}
+.hero .device{width:250px;height:290px;border:1px solid #9bcfff55;border-radius:28px;background:linear-gradient(145deg,#1c4263dd,#091522);color:#c6e6ff;transform:rotate(-8deg);box-shadow:0 35px 90px #0009,0 0 50px #4b9ff533;font-size:12px;letter-spacing:2px}
+.hero .device strong{font-size:38px;color:#b9e1ff}
+.btn{border-radius:24px;padding:14px 23px;font-size:11px;letter-spacing:.5px;text-transform:uppercase}
+.primary{background:#f4f7fb;color:#101a27}.primary:hover{background:#b8e0ff}
+.secondary{border-color:#ffffff55;color:#eef6ff}
+.notice{border-radius:12px;background:#111e2d;border-color:#ffffff1b;color:#eaf3ff}
+.notice p{color:#aabbd0}
+.console-section,.play-section,.section{border-color:#ffffff17}
+.console-section{padding:45px 0 55px}
+h2{font-size:clamp(25px,3vw,34px);letter-spacing:-1px}
+.eyebrow{color:#9bd4ff}
+.console-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.console-card{min-height:160px;border-radius:12px;background:#101a28;border-color:#ffffff20;transition:transform .22s,border-color .22s,box-shadow .22s}
+.console-card img{height:105px;background:radial-gradient(ellipse,#284765,#0b111b 72%);padding:10px}
+.console-card span{font-size:12px;padding:10px 12px 2px}.console-card small{font-size:8px;padding:0 12px 10px}
+.console-card:hover,.console-card.active{transform:translateY(-5px) scale(1.015);border-color:#9bd4ff;box-shadow:0 15px 35px #0009,0 0 20px #56aaff22}
+.console-library{background:#0b1420;border-color:#ffffff22}
+.console-game{background:#111f30;border-color:#ffffff19}
+.play-section{padding:55px 0 75px;background:transparent}
+.play-section .head{align-items:center}
+.play-section h2{font-size:clamp(28px,3.4vw,42px)}
+.library-tools{display:flex;gap:10px;margin:24px 0 15px;flex-wrap:wrap}
+.library-tools input,.library-tools select{background:#101a28;color:#f1f6fc;border:1px solid #ffffff24;border-radius:22px;padding:13px 18px;font:12px Manrope;outline:none}
+.library-tools input:focus,.library-tools select:focus{border-color:#9bd4ff;box-shadow:0 0 0 3px #56aaff20}
+.library-tools input{flex:1;min-width:220px}
+.library-status{font:10px 'DM Mono';color:#a9c7e5;margin:14px 0}
+.play-grid{display:flex;gap:15px;overflow-x:auto;overflow-y:hidden;padding:12px 3px 24px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#6baeea55 transparent}
+.play-card{flex:0 0 210px;min-height:345px;border-radius:12px;background:linear-gradient(160deg,#172538,#0b111b);border:1px solid #ffffff1e;overflow:hidden;scroll-snap-align:start;transition:transform .22s,border-color .22s,box-shadow .22s}
+.play-card:hover{transform:translateY(-7px) scale(1.025);border-color:#a4d8ff;box-shadow:0 20px 45px #0009,0 0 24px #56aaff1c}
+.cover{height:195px;display:flex;flex-direction:column;justify-content:flex-end;padding:15px;background-image:radial-gradient(circle at 70% 20%,#4b91c8,#101c2d 68%);position:relative}
+.cover:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#050a12dd,transparent 75%),repeating-linear-gradient(135deg,transparent 0 18px,#ffffff09 19px 20px);z-index:0}
+.cover>*{position:relative;z-index:1}
+.poster-mark{font-size:42px;font-weight:900;letter-spacing:-3px;color:#ffffffd9;text-shadow:0 4px 20px #0009}
+.poster-name{font-size:15px;font-weight:900;line-height:1.15;color:#fff}
+.cover-tag{position:absolute;top:12px;left:12px;font:8px 'DM Mono';letter-spacing:1px;color:#d8edff;background:#07111dcc;border:1px solid #ffffff30;border-radius:20px;padding:5px 8px}
+.play-info{padding:13px}
+.play-info h3{font-size:13px;line-height:1.3;margin:7px 0}
+.play-info p{font-size:10px;line-height:1.5;margin:7px 0 12px}
+.play-meta{font-size:8px;letter-spacing:.7px;color:#a8d6ff}
+.game-actions{display:flex;flex-direction:column;gap:7px}
+.play-button{border-radius:22px;padding:10px;background:#edf5ff;color:#0b1725;font-size:9px;letter-spacing:.6px}
+.play-button:hover{background:#a9d9ff}
+.play-button.muted{background:#253346;color:#91a3b8}
+.source-link{font-size:9px;color:#a9c9e9;text-align:center}
+.library-more{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.library-more button{border-radius:22px;background:#142438;color:#eaf4ff;border:1px solid #ffffff30;padding:12px 20px;font-size:10px}
+.library-more a{font-size:10px;color:#9ecfff}
+.play-note{font-size:10px;color:#8196ad;max-width:850px}
+.modal{background:#02050bee;backdrop-filter:blur(18px)}
+.modal-box{border-radius:14px;border-color:#ffffff30}
+.modal-head{background:#0e1a29}
+.modal-actions a,.modal-actions button{border-radius:20px}
+footer{border-color:#ffffff17;color:#8499b2}
+.console-game-list{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){.console-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero .art{right:2%;opacity:.65}.play-card{flex-basis:190px}}
+@media(max-width:760px){.top{height:62px;padding:0 18px}.top nav{display:none}.wrap{padding:0 17px}.hero{min-height:470px;padding:48px 25px;margin:12px 0 20px;border-radius:15px}.hero .art{right:-12%;width:60%;opacity:.35}.hero h1{font-size:48px;letter-spacing:-2px}.hero p{font-size:12px}.hero .device{width:180px;height:220px}.console-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.console-card{min-height:180px}.console-card img{height:120px}.console-game-list{grid-template-columns:repeat(2,minmax(0,1fr))}.play-card{flex-basis:175px;min-height:330px}.cover{height:165px}.play-section{padding:38px 0 55px}}
+@media(max-width:420px){.hero{min-height:430px}.hero h1{font-size:42px}.hero .art{right:-25%;opacity:.25}.console-grid{gap:9px}.console-card{min-height:160px}.console-card img{height:105px}.play-card{flex-basis:158px}.cover{height:145px}.play-info{padding:10px}}
 </style></head><body>
-<header class="top"><a class="brand" href="#">RETRO<b>PORTS</b><small>GAME PORT DIRECTORY</small></a><nav><a href="#jogar">Jogar agora</a><a href="#catalogo">Ports</a><a href="#fontes">Fontes</a><a href="#seguranca">Segurança</a></nav><a href="https://github.com/wesleynicolau/retroports" target="_blank" rel="noopener">GitHub ↗</a></header>
-<main class="wrap"><section class="hero"><div><div class="eyebrow">● DIRETÓRIO DE PORTS • COMUNIDADE GLOBAL</div><h1>Seus clássicos.<br><span>Novos caminhos.</span></h1><p>Encontre ports, engines abertas e projetos de preservação para Android, PC e outras plataformas. Acesse diretamente as páginas dos desenvolvedores.</p><a class="btn primary" href="#catalogo">Explorar catálogo ↓</a><a class="btn secondary" href="#seguranca">Acessar com segurança</a><p><b>Fontes oficiais</b> · <b>Projetos independentes</b> · <b>Seus próprios arquivos</b></p></div><div class="art"><div class="device">RETRO / REIMAGINED<strong>▰ ▰ ▰</strong>PRESS START</div></div></section>
+<div class="rp-systembar"><span>RETROPORTS</span><span>HOME　　BIBLIOTECA　　COLEÇÕES</span><span>● ONLINE　　⌕</span></div><header class="top"><a class="brand" href="#">RETRO<b>PORTS</b><small>GAME PORT DIRECTORY</small></a><nav><a href="#jogar">Jogar agora</a><a href="#catalogo">Ports</a><a href="#fontes">Fontes</a><a href="#seguranca">Segurança</a></nav><a href="https://github.com/wesleynicolau/retroports" target="_blank" rel="noopener">GitHub ↗</a></header>
+<main class="wrap"><section class="hero"><div><div class="eyebrow">● RETROPORTS OS • EXPERIÊNCIA CONSOLE</div><h1>Seu universo<br><span>de games.</span></h1><p>Uma biblioteca de clássicos, ports e experiências retrô. Escolha um jogo, descubra onde jogar e continue de onde parou.</p><a class="btn primary" href="#catalogo">Explorar biblioteca ↓</a><a class="btn secondary" href="#seguranca">Acessar com segurança</a><p><b>Fontes oficiais</b> · <b>Projetos independentes</b> · <b>Seus próprios arquivos</b></p></div><div class="art"><div class="device">RETRO / REIMAGINED<strong>▰ ▰ ▰</strong>PRESS START</div></div></section>
 <div class="notice"><b>ⓘ Um diretório, não um repositório de jogos.</b><p>O RetroPorts não hospeda ROMs, ISOs, APKs de terceiros ou arquivos protegidos. Os links levam às páginas dos projetos. Alguns ports exigem arquivos extraídos de uma cópia legítima do jogo.</p></div>
 
 <section class="console-section" id="consoles">
-  <div class="eyebrow">ESCOLHA SEU CONSOLE</div>
-  <div class="head"><div><h2>Biblioteca por plataforma</h2><p>Clique na imagem de um console para abrir sua coleção de jogos.</p></div></div>
+  <div class="eyebrow">GAME HUB • PLATAFORMAS</div>
+  <div class="head"><div><h2>Escolha sua plataforma</h2><p>Clique na imagem de um console para abrir sua coleção de jogos.</p></div></div>
   <div class="console-grid" id="consoleGrid">
     <button class="console-card" data-console="ps1"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/PlayStation-SCPH-1000-with-Controller.jpg?width=900" alt="Console PlayStation original"><span>PlayStation 1</span><small>PS1 · 32 bits</small></button>
     <button class="console-card" data-console="ps2"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/PS2-Fat-Console-Set.jpg?width=900" alt="Console PlayStation 2"><span>PlayStation 2</span><small>PS2 · 128 bits</small></button>
@@ -72,8 +148,8 @@
 </section>
 
 <section class="play-section" id="jogar">
-<div class="eyebrow">ARCADE RETROPORTS • CATÁLOGO GLOBAL</div>
-<div class="head"><div><h2>Uma biblioteca inteira de ports</h2><p>Pesquise centenas de jogos, filtre por gênero e abra a versão web sem sair do RetroPorts.</p></div><span class="count" id="libraryCount">Carregando biblioteca…</span></div>
+<div class="eyebrow">SUA COLEÇÃO • TODOS OS JOGOS</div>
+<div class="head"><div><h2>Descubra seu próximo jogo</h2><p>Navegue pela coleção, encontre seus favoritos e abra as versões web disponíveis.</p></div><span class="count" id="libraryCount">Carregando biblioteca…</span></div>
 <div class="library-tools"><input id="gameSearch" type="search" placeholder="Buscar GTA, Doom, Sonic, Crash, Mario…"><select id="gameCategory"><option value="">Todos os gêneros</option></select><select id="gameAvailability"><option value="all">Todos os projetos</option><option value="playable">Com link para jogar</option><option value="source">Somente código-fonte</option></select></div>
 <div class="library-status" id="libraryStatus">Preparando catálogo…</div>
 <div class="play-grid" id="playGrid"></div>
@@ -88,6 +164,8 @@
 <section id="fontes" class="section"><div class="eyebrow">MAPA DA INTERNET</div><h2>Diretórios para explorar</h2><p>Catálogos que ajudam a descobrir projetos; confira sempre a origem de cada arquivo.</p><div class="sources"><a class="source" href="https://recompa.app/" target="_blank" rel="noopener"><b>Recompa ↗</b><small>Launcher e catálogo de ports Android.</small></a><a class="source" href="https://droidports.com/games/" target="_blank" rel="noopener"><b>DroidPorts ↗</b><small>Catálogo Android com filtros e informações de compatibilidade.</small></a><a class="source" href="https://openportsgames.com/" target="_blank" rel="noopener"><b>OpenPortsGames ↗</b><small>Diretório de projetos de ports para várias plataformas.</small></a><a class="source" href="https://portedgames.org/" target="_blank" rel="noopener"><b>Ported Games ↗</b><small>Índice de ports e projetos comunitários.</small></a></div></section>
 <section id="seguranca" class="safety"><div><div class="eyebrow">SEGURANÇA EM PRIMEIRO LUGAR</div><h2>Baixe com consciência.</h2><p>Um link listado aqui não significa que o arquivo foi auditado. Verifique o projeto antes de instalar.</p></div><ul><li>Prefira releases publicados pelo repositório ou site oficial.</li><li>Confira autor, licença, versão, hash e assinatura quando disponíveis.</li><li>Evite APKs reempacotados, encurtadores e instaladores de terceiros.</li><li>Não conceda permissões desnecessárias nem informe senhas.</li><li>Use arquivos de jogos que você possui legalmente e respeite as licenças.</li></ul></section>
 <section class="section"><div class="eyebrow">SOBRE O PROJETO</div><h2>Preservar. Descobrir. Jogar.</h2><p>RetroPorts é um diretório independente para facilitar a descoberta de projetos de ports e preservação de jogos. Não somos afiliados às empresas ou marcas citadas.</p></section></main>
+
+<div class="rp-controller-hint"><span>✕ SELECIONAR</span><span>○ VOLTAR</span><span>OPTIONS MENU</span><span>← → NAVEGAR</span></div>
 <footer><b>RETROPORTS</b><span>Feito para quem curte jogos e preservação digital.</span><span>© 2026</span></footer>
 <script>
 const grid=document.getElementById("playGrid");
@@ -142,4 +220,13 @@ const projects=[
 {game:"Balatro",project:"Balatro Mobile Maker",platform:["Android","iOS"],kind:"Recompilação",desc:"Ferramenta comunitária; confira requisitos e estado do projeto no repositório.",url:"https://github.com/blake502/balatro-mobile-maker"}
 ];
 const el=id=>document.getElementById(id);function render(){const q=el("q").value.toLowerCase().trim(),p=el("platform").value,k=el("kind").value;const items=projects.filter(x=>(!q||[x.game,x.project,x.desc].join(" ").toLowerCase().includes(q))&&(!p||x.platform.includes(p))&&(!k||x.kind===k));el("count").textContent=items.length+" projetos";el("empty").hidden=items.length>0;el("cards").innerHTML=items.map(x=>'<article class="card"><div class="tags"><span>'+x.platform.join(" · ")+'</span><span>'+x.kind+'</span></div><h3>'+x.game+'</h3><div class="project">'+x.project+'</div><p>'+x.desc+'</p><div class="bottom"><span>● Projeto listado</span><a href="'+x.url+'" target="_blank" rel="noopener noreferrer">Fonte oficial ↗</a></div></article>').join("")}["q","platform","kind"].forEach(id=>el(id).addEventListener(id==="q"?"input":"change",render));render();
+
+/* Keyboard/controller-style navigation for the console interface */
+document.addEventListener("keydown",e=>{
+ if(["ArrowLeft","ArrowRight"].includes(e.key) && !["INPUT","SELECT","TEXTAREA"].includes(document.activeElement.tagName)){
+  const cards=[...document.querySelectorAll(".play-card")];
+  const active=document.activeElement.closest(".play-card");
+  if(cards.length){let i=active?cards.indexOf(active):0;i=Math.max(0,Math.min(cards.length-1,i+(e.key==="ArrowRight"?1:-1)));const target=cards[i].querySelector("button,a");if(target){target.focus();cards[i].scrollIntoView({behavior:"smooth",block:"nearest",inline:"center"});}e.preventDefault();}
+ }
+});
 </script></body></html>
