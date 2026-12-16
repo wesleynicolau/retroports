@@ -15,6 +15,25 @@
 <section class="section"><div class="eyebrow">SOBRE O PROJETO</div><h2>Preservar. Descobrir. Jogar.</h2><p>RetroPorts é um diretório independente para facilitar a descoberta de projetos de ports e preservação de jogos. Não somos afiliados às empresas ou marcas citadas.</p></section></main>
 <footer><b>RETROPORTS</b><span>Feito para quem curte jogos e preservação digital.</span><span>© 2026</span></footer>
 <script>
+const browserGames=[
+{title:"2048",genre:"PUZZLE • WEB",desc:"Una os números e alcance o bloco 2048.",url:"https://play2048.co/",theme:"",logo:"2048"},
+{title:"Hextris",genre:"ARCADE • WEB",desc:"Gire o hexágono e combine blocos coloridos.",url:"https://hextris.io/",theme:"hex",logo:"HEXTRIS"},
+{title:"A Dark Room",genre:"AVENTURA • WEB",desc:"Uma aventura minimalista de sobrevivência e exploração.",url:"https://adarkroom.doublespeakgames.com/",theme:"dark",logo:"A DARK ROOM"},
+{title:"Astray",genre:"PUZZLE 3D • WEB",desc:"Encontre a saída de labirintos tridimensionais.",url:"https://wwwtyro.github.io/Astray/",theme:"astray",logo:"ASTRAY"},
+{title:"Clumsy Bird",genre:"ARCADE • WEB",desc:"Desvie dos obstáculos nesta aventura de voo.",url:"https://ellisonleao.github.io/clumsy-bird/",theme:"bird",logo:"CLUMSY BIRD"},
+{title:"3D.City",genre:"SIMULAÇÃO • WEB",desc:"Construa e administre uma cidade em 3D.",url:"https://lo-th.github.io/3d.city/index.html",theme:"astray",logo:"3D CITY"},
+{title:"Candy Box 2",genre:"AVENTURA • WEB",desc:"Uma aventura incremental com visual em ASCII.",url:"https://candybox2.github.io/",theme:"dark",logo:"CANDY BOX 2"},
+{title:"Catch The Cat",genre:"ESTRATÉGIA • WEB",desc:"Cerque o gato antes que ele escape do tabuleiro.",url:"https://ganlvtech.github.io/phaser-catch-the-cat/",theme:"hex",logo:"CATCH THE CAT"}
+];
+const pg=document.getElementById("playGrid");pg.innerHTML=browserGames.map((g,i)=>'<article class="play-card"><div class="cover '+g.theme+'"><div><small>'+g.genre+'</small><div class="logo">'+g.logo+'</div></div></div><div class="play-info"><h3>'+g.title+'</h3><p>'+g.desc+'</p><button class="play-button" type="button" data-game="'+i+'">▶ JOGAR AGORA</button></div></article>').join("");
+const modal=document.getElementById("gameModal"),frame=document.getElementById("gameFrame"),title=document.getElementById("gameTitle"),external=document.getElementById("gameExternal");
+function openGame(i){const g=browserGames[i];title.textContent=g.title;external.href=g.url;frame.src=g.url;modal.classList.add("open");document.body.style.overflow="hidden"}
+function closeGame(){modal.classList.remove("open");frame.src="about:blank";document.body.style.overflow=""}
+pg.addEventListener("click",e=>{const b=e.target.closest("[data-game]");if(b)openGame(Number(b.dataset.game))});
+document.getElementById("gameClose").addEventListener("click",closeGame);
+modal.addEventListener("click",e=>{if(e.target===modal)closeGame()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&modal.classList.contains("open"))closeGame()});
+
 const projects=[
 {game:"Diablo & Hellfire",project:"DevilutionX",platform:["Android","PC","iOS"],kind:"Source port",desc:"Engine open source para Diablo e Hellfire. Requer os arquivos de dados do jogo original.",url:"https://github.com/diasurgical/devilutionX"},
 {game:"The Elder Scrolls III: Morrowind",project:"OpenMW",platform:["Android","PC"],kind:"Engine recreation",desc:"Engine moderna e open source para Morrowind. Consulte downloads e instruções oficiais.",url:"https://openmw.org/downloads/"},
