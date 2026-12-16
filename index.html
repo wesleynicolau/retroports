@@ -70,7 +70,8 @@
     <p class="console-hint" id="consoleHint"></p>
   </div>
 </section>
-\n<section class="play-section" id="jogar">
+
+<section class="play-section" id="jogar">
 <div class="eyebrow">ARCADE RETROPORTS • CATÁLOGO GLOBAL</div>
 <div class="head"><div><h2>Uma biblioteca inteira de ports</h2><p>Pesquise centenas de jogos, filtre por gênero e abra a versão web sem sair do RetroPorts.</p></div><span class="count" id="libraryCount">Carregando biblioteca…</span></div>
 <div class="library-tools"><input id="gameSearch" type="search" placeholder="Buscar GTA, Doom, Sonic, Crash, Mario…"><select id="gameCategory"><option value="">Todos os gêneros</option></select><select id="gameAvailability"><option value="all">Todos os projetos</option><option value="playable">Com link para jogar</option><option value="source">Somente código-fonte</option></select></div>
@@ -126,7 +127,8 @@ nes:{name:"Nintendo / NES",games:["Super Mario Bros. 3","The Legend of Zelda","M
 const consoleGrid=document.getElementById("consoleGrid"),consoleLibrary=document.getElementById("consoleLibrary");
 consoleGrid.addEventListener("click",e=>{const card=e.target.closest("[data-console]");if(!card)return;const data=consoleCollections[card.dataset.console];if(!data)return;document.querySelectorAll(".console-card").forEach(c=>c.classList.toggle("active",c===card));document.getElementById("consoleLibraryTitle").textContent=data.name+" — biblioteca";document.getElementById("consoleGameList").innerHTML=data.games.map((name,i)=>'<div class="console-game"><b>'+String(i+1).padStart(2,"0")+' · '+name+'</b><small>Cadastro do jogo · disponibilidade de port a verificar</small></div>').join("");document.getElementById("consoleHint").textContent=data.note;consoleLibrary.classList.add("open");consoleLibrary.scrollIntoView({behavior:"smooth",block:"start"});});
 document.getElementById("consoleBack").addEventListener("click",()=>{consoleLibrary.classList.remove("open");document.querySelectorAll(".console-card").forEach(c=>c.classList.remove("active"));document.getElementById("consoles").scrollIntoView({behavior:"smooth",block:"start"});});
-\nconst projects=[
+
+const projects=[
 {game:"Diablo & Hellfire",project:"DevilutionX",platform:["Android","PC","iOS"],kind:"Source port",desc:"Engine open source para Diablo e Hellfire. Requer os arquivos de dados do jogo original.",url:"https://github.com/diasurgical/devilutionX"},
 {game:"The Elder Scrolls III: Morrowind",project:"OpenMW",platform:["Android","PC"],kind:"Engine recreation",desc:"Engine moderna e open source para Morrowind. Consulte downloads e instruções oficiais.",url:"https://openmw.org/downloads/"},
 {game:"Half-Life",project:"Xash3D FWGS",platform:["Android","PC","iOS"],kind:"Source port",desc:"Engine compatível com Half-Life. Consulte releases e documentação do projeto.",url:"https://github.com/FWGS/xash3d-fwgs/releases"},
