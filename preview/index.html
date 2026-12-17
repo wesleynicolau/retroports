@@ -1,132 +1,107 @@
 <!doctype html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827">
-<meta name="description" content="RetroPorts — catálogo de jogos para navegador.">
-<title>RetroPorts — Catálogo de Jogos</title>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11120f"><meta name="description" content="RetroPorts — biblioteca de jogos organizada por plataforma.">
+<title>RetroPorts — Biblioteca</title>
 <style>
-:root{color-scheme:dark;--bg:#0c1220;--panel:#151f30;--panel2:#1b2940;--line:#2b3a50;--text:#f3f6fb;--muted:#a8b4c6;--blue:#3989e8;--green:#36b37e}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 Arial,Helvetica,sans-serif}
-header{background:#111b2b;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-.top{max-width:1400px;margin:auto;padding:17px 24px;display:flex;align-items:center;gap:22px}
-.logo{font-size:22px;font-weight:900;letter-spacing:2px;white-space:nowrap}.logo span{color:#69aefb}
-.tagline{color:var(--muted);font-size:12px}
-main{max-width:1400px;margin:auto;padding:25px 24px 48px}
-.toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:17px}
-#search{flex:1 1 260px;min-width:180px;background:var(--panel);border:1px solid var(--line);border-radius:7px;color:var(--text);padding:13px 15px;outline:none}
-#search:focus{border-color:var(--blue);box-shadow:0 0 0 2px #3989e833}
-select{background:var(--panel);border:1px solid var(--line);border-radius:7px;color:var(--text);padding:12px;max-width:100%}
-.stats{color:var(--muted);font-size:12px;white-space:nowrap}
-#categories{display:flex;gap:8px;overflow:auto;padding:2px 0 14px;scrollbar-width:thin}
-.cat{flex:0 0 auto;border:1px solid var(--line);border-radius:20px;background:var(--panel);color:#cbd5e1;padding:8px 13px;font-size:12px;cursor:pointer}
-.cat.active{background:#173b64;border-color:#3989e8;color:#fff}
-.section-title{display:flex;justify-content:space-between;align-items:center;margin:7px 0 14px}
-.section-title h1{font-size:20px;margin:0}.section-title span{color:var(--muted);font-size:12px}
-#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:15px}
-.game{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
-.game:hover{border-color:#578bc5;transform:translateY(-2px)}
-.cover{position:relative;aspect-ratio: .82;background:linear-gradient(145deg,#253d5c,#111b2b);overflow:hidden;display:flex;align-items:center;justify-content:center}
-.cover img{width:100%;height:100%;object-fit:cover;display:block}
-.no-cover{padding:15px;text-align:center;font-weight:800;font-size:17px;line-height:1.2;color:#c7d9ee;overflow-wrap:anywhere}
-.game-info{padding:11px;display:flex;flex-direction:column;gap:7px;flex:1}
-.game-title{font-size:13px;font-weight:700;line-height:1.3;min-height:34px}
-.meta{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
-.status{font-size:10px;color:#8edbb7}
-.status.off{color:#f0c27c}
-.play{margin-top:auto;border:0;border-radius:5px;background:var(--blue);color:white;padding:9px 10px;font-weight:700;font-size:12px;cursor:pointer}
-.play:hover{background:#57a0f2}.play:disabled{background:#344154;color:#9ba8b9;cursor:not-allowed}
-#empty{display:none;padding:40px 15px;text-align:center;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:8px}
-.pager{display:flex;align-items:center;justify-content:center;gap:12px;margin:24px 0 0}
-.pager button{background:var(--panel2);border:1px solid var(--line);border-radius:5px;color:white;padding:9px 15px;cursor:pointer}.pager button:disabled{opacity:.4;cursor:not-allowed}
-#pageLabel{font-size:12px;color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:18px 24px;text-align:center;color:#8290a4;font-size:11px}
-@media(max-width:600px){.top{padding:14px}.tagline{display:none}main{padding:17px 13px 35px}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.game-info{padding:9px}.game-title{font-size:12px}.stats{width:100%}.section-title h1{font-size:18px}}
-</style>
-</head>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap');
+:root{--bg:#11120f;--surface:#191a16;--surface2:#20211c;--line:#34352e;--text:#f0efe8;--muted:#a4a397;--accent:#d6b36a;--accent2:#9e8148}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif}
+header{height:72px;border-bottom:1px solid var(--line);background:#11120ff2;position:sticky;top:0;z-index:20;backdrop-filter:blur(16px)}
+.header-inner{max-width:1440px;height:100%;margin:auto;padding:0 34px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:20px;letter-spacing:3px;font-weight:800}.brand span{color:var(--accent)}
+.header-note{font:10px 'DM Mono',monospace;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+main{max-width:1440px;margin:auto;padding:34px}
+.intro{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:28px}
+.eyebrow{font:10px 'DM Mono',monospace;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:11px}
+h1{font-size:clamp(28px,3vw,42px);letter-spacing:-1.5px;line-height:1.08;margin:0;font-weight:700}
+.intro p{max-width:430px;color:var(--muted);font-size:12px;line-height:1.7;margin:0}
+.platform-heading{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:17px;margin:0 0 14px}
+.platform-heading h2,.library-heading h2{font:600 13px 'DM Mono',monospace;letter-spacing:1.4px;text-transform:uppercase;margin:0}
+.platform-heading span{font:10px 'DM Mono',monospace;color:var(--muted)}
+#platforms{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-bottom:32px}
+.platform{height:116px;position:relative;overflow:hidden;border:1px solid var(--line);background:linear-gradient(135deg,#24251f,#171813);text-align:left;padding:15px;cursor:pointer;transition:border-color .18s,background .18s}
+.platform:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 20%,#d6b36a0d 100%);pointer-events:none}
+.platform:hover,.platform.active{border-color:var(--accent);background:linear-gradient(135deg,#343126,#1c1c16)}
+.platform .platform-index{font:9px 'DM Mono',monospace;color:var(--accent);letter-spacing:1px}
+.platform .platform-name{display:block;position:relative;margin-top:16px;font:600 21px Oswald,Arial,sans-serif;letter-spacing:.3px;text-transform:uppercase}
+.platform .platform-count{position:absolute;right:13px;bottom:12px;font:9px 'DM Mono',monospace;color:var(--muted)}
+.toolbar{display:flex;align-items:center;gap:10px;margin:0 0 14px;flex-wrap:wrap}
+#search{flex:1 1 250px;min-width:180px;background:#191a16;border:1px solid var(--line);color:var(--text);padding:12px 14px;font:12px Manrope,Arial,sans-serif;outline:none}
+#search:focus{border-color:var(--accent)}
+select{background:#191a16;border:1px solid var(--line);color:var(--text);padding:12px;font:11px Manrope,Arial,sans-serif}
+#resultCount{font:10px 'DM Mono',monospace;color:var(--muted);margin-left:auto}
+.library-heading{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px;margin:0 0 15px}
+.library-heading h2{font-size:14px}
+.library-heading span{font:10px 'DM Mono',monospace;color:var(--muted)}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:13px}
+.game{min-width:0;background:#191a16;border:1px solid #34352e;transition:border-color .18s,transform .18s}
+.game:hover{border-color:#82734f;transform:translateY(-2px)}
+.cover{aspect-ratio:.78;background:#23241e;position:relative;overflow:hidden}
+.cover img{display:block;width:100%;height:100%;object-fit:cover}
+.cover-placeholder{position:absolute;inset:0;display:flex;align-items:flex-end;padding:14px;background:linear-gradient(145deg,#34352e,#191a16 75%);color:#aaa99c;font:600 18px Oswald,sans-serif;letter-spacing:.5px;text-transform:uppercase;overflow-wrap:anywhere}
+.cover-placeholder:before{content:"";position:absolute;top:13px;left:14px;width:22px;height:2px;background:var(--accent)}
+.game-body{padding:11px 11px 12px}
+.game-title{font-size:12px;font-weight:700;line-height:1.35;min-height:32px}
+.game-platform{font:9px 'DM Mono',monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin:8px 0}
+.game-state{font:9px 'DM Mono',monospace;color:#9bb89b;margin-bottom:9px}.game-state.off{color:#b79b70}
+.play{width:100%;border:1px solid var(--accent2);background:transparent;color:var(--accent);padding:9px;font:500 10px 'DM Mono',monospace;letter-spacing:1px;cursor:pointer}
+.play:hover:not(:disabled){background:var(--accent);color:#171811}.play:disabled{border-color:#414139;color:#77766d;cursor:not-allowed}
+#empty{display:none;padding:45px;text-align:center;border:1px dashed var(--line);color:var(--muted);font-size:13px}
+.pagination{display:flex;align-items:center;justify-content:center;gap:14px;padding:26px 0 10px}
+.pagination button{border:1px solid var(--line);background:#191a16;color:var(--text);padding:9px 14px;font:10px 'DM Mono',monospace;cursor:pointer}
+.pagination button:disabled{opacity:.35;cursor:not-allowed}
+#pageInfo{font:10px 'DM Mono',monospace;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:22px;text-align:center;color:#77776e;font:9px 'DM Mono',monospace;letter-spacing:1px}
+@media(max-width:1000px){#platforms{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:650px){header{height:60px}.header-inner{padding:0 16px}.header-note{display:none}main{padding:23px 14px}.intro{display:block}.intro p{margin-top:12px}#platforms{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.platform{height:100px;padding:12px}.platform .platform-name{font-size:19px;margin-top:12px}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.game-body{padding:9px}.game-title{font-size:11px}.toolbar{gap:7px}select{flex:1}.library-heading h2{font-size:12px}}
+</style></head>
 <body>
-<header><div class="top"><div class="logo">RETRO<span>PORTS</span></div><div class="tagline">Catálogo de jogos para navegador</div></div></header>
+<header><div class="header-inner"><div class="brand">RETRO<span>PORTS</span></div><div class="header-note">Game library / arquivo digital</div></div></header>
 <main>
-<div class="toolbar"><input id="search" type="search" placeholder="Buscar jogo pelo nome..." autocomplete="off"><select id="sort"><option value="featured">Destaques primeiro</option><option value="az">Nome: A–Z</option><option value="za">Nome: Z–A</option></select><div class="stats" id="stats">Carregando catálogo...</div></div>
-<nav id="categories" aria-label="Categorias"></nav>
-<div class="section-title"><h1 id="heading">Todos os jogos</h1><span id="shown"></span></div>
-<div id="grid"></div><div id="empty">Nenhum jogo encontrado. Tente outro nome ou categoria.</div>
-<div class="pager"><button id="prev">← Anterior</button><span id="pageLabel">Página 1</span><button id="next">Próxima →</button></div>
-</main>
-<footer>RetroPorts · Catálogo independente de jogos e ports para navegador.</footer>
+<section class="intro"><div><div class="eyebrow">Biblioteca de jogos</div><h1>Escolha sua plataforma.</h1></div><p>Uma coleção de jogos clássicos, ports e experiências para navegador. Explore por console ou pesquise diretamente pelo título.</p></section>
+<div class="platform-heading"><h2>Plataformas</h2><span id="platformSummary">CARREGANDO</span></div>
+<nav id="platforms" aria-label="Plataformas"></nav>
+<div class="toolbar"><input id="search" type="search" placeholder="Buscar jogo pelo nome..." autocomplete="off"><select id="sort"><option value="featured">Seleção recomendada</option><option value="az">Nome A–Z</option><option value="za">Nome Z–A</option></select><span id="resultCount"></span></div>
+<div class="library-heading"><h2 id="libraryTitle">Todos os jogos</h2><span id="libraryMeta"></span></div>
+<div id="grid"></div><div id="empty">Nenhum título encontrado nesta plataforma.</div>
+<div class="pagination"><button id="prev">← ANTERIOR</button><span id="pageInfo">1 / 1</span><button id="next">PRÓXIMA →</button></div>
+</main><footer>RETROPORTS · CATÁLOGO DE PORTS E PROJETOS DE PRESERVAÇÃO</footer>
 <script>
-(function(){
+(()=>{
 'use strict';
-const BASE="../data/";
-const PAGE_SIZE=48;
+const DATA="../data/",PAGE=48;
 const $=id=>document.getElementById(id);
-let games=[],art={},categories=[],category='all',page=1,query='',sort='featured';
-const labels={shooters:'Tiro',action:'Ação',adventure:'Aventura',rpg:'RPG',strategy:'Estratégia',racing:'Corrida',arcade:'Arcade',horror:'Terror',sandbox:'Sandbox',indie:'Indies',tools:'Ferramentas',libraries:'Portais'};
-function coverUrl(g){const id=art[g.id];return id===undefined?null:'https://cdn.jsdelivr.net/gh/gn-math/covers@main/'+encodeURIComponent(id)+'.png'}
-function getFiltered(){
- let list=games.filter(g=>(category==='all'||g.category===category)&&(!query||g.title.toLocaleLowerCase('pt-BR').includes(query)));
- if(sort==='az')list.sort((a,b)=>a.title.localeCompare(b.title,'pt-BR'));
- else if(sort==='za')list.sort((a,b)=>b.title.localeCompare(a.title,'pt-BR'));
- else list.sort((a,b)=>Number(!!b.featured)-Number(!!a.featured)||Number(!!b.playable)-Number(!!a.playable)||a.title.localeCompare(b.title,'pt-BR'));
- return list;
+let games=[],art={},categories=[],platform='all',query='',sort='featured',page=1;
+const groups=[
+ {id:'ps1',name:'PlayStation',sub:'PS1',ids:['crash-bash-online','crash-team-racing','gran-turismo-2','grand-theft-auto-2','pepsiman','tomb-raider','wipeout','legend-of-legaia','silent-hill-origins']},
+ {id:'ps2',name:'PlayStation 2',sub:'PS2',ids:['god-of-war-ii-gran-turismo-4','dragon-ball-z-budokai-tenkaichi-3','grand-theft-auto-iii','grand-theft-auto-vice-city','ratchet-clank','fifa-street-2','need-for-speed-most-wanted','need-for-speed-underground-2','pro-evolution-soccer-6','tekken-5-dark-resurrection','harry-potter-and-the-chamber-of-secrets']},
+ {id:'psp',name:'PlayStation Portable',sub:'PSP',ids:['god-of-war-chains-of-olympus-ghost-of-sparta','grand-theft-auto-chinatown-wars','hot-shots-tennis','silent-hill-origins']},
+ {id:'n64',name:'Nintendo 64',sub:'N64',ids:['diddy-kong-racing','goldeneye-007','perfect-dark','super-mario-64','super-smash-bros']},
+ {id:'gamecube',name:'GameCube',sub:'GAMECUBE',ids:['animal-crossing','pikmin','star-fox-adventures','super-mario-sunshine','the-legend-of-zelda-twilight-princess']},
+ {id:'wii',name:'Nintendo Wii',sub:'WII',ids:['mario-kart-wii','new-super-mario-bros-wii','super-mario-galaxy','the-legend-of-zelda-twilight-princess']},
+ {id:'gba',name:'Game Boy Advance',sub:'GBA',ids:['pokemon-emerald','golden-sun','kingdom-hearts-chain-of-memories','apotris']},
+ {id:'snes',name:'Super Nintendo',sub:'SNES',ids:['the-legend-of-zelda-a-link-to-the-past','super-mario-kart','nhl-94']},
+ {id:'nes',name:'Nintendo Entertainment System',sub:'NES',ids:['zelda-ii-the-adventure-of-link','battle-city','bubble-bobble']},
+ {id:'sega',name:'Mega Drive / Sega',sub:'SEGA',ids:['sonic-the-hedgehog','sonic-the-hedgehog-2','road-rash','sonic-the-fighters']},
+ {id:'arcade',name:'Arcade',sub:'ARCADE',ids:['daytona-usa','pacman','xgalaga','bubble-bobble','sonic-the-fighters','battle-city']}
+];
+function groupFor(g){for(const p of groups)if(p.ids.includes(g.id))return p.id;return 'pc'}
+function getPlatformGames(){return games.filter(g=>platform==='all'||groupFor(g)===platform)}
+function cover(g){const id=art[g.id];return id===undefined?null:'https://cdn.jsdelivr.net/gh/gn-math/covers@main/'+id+'.png'}
+function drawPlatforms(){
+ const nav=$('platforms');nav.replaceChildren();
+ const counts={};games.forEach(g=>{const id=groupFor(g);counts[id]=(counts[id]||0)+1});
+ const items=[{id:'all',sub:'ALL',name:'Biblioteca completa'},...groups.filter(p=>counts[p.id]).map(p=>({...p})),{id:'pc',sub:'PC / WEB',name:'PC & Browser'}];
+ items.forEach((p,i)=>{const b=document.createElement('button');b.className='platform'+(platform===p.id?' active':'');b.type='button';const ix=document.createElement('span');ix.className='platform-index';ix.textContent=p.sub;const name=document.createElement('strong');name.className='platform-name';name.textContent=p.name;const count=document.createElement('span');count.className='platform-count';count.textContent=(p.id==='all'?games.length:(counts[p.id]||0))+' TÍTULOS';b.append(ix,name,count);b.onclick=()=>{platform=p.id;page=1;drawPlatforms();render()};nav.append(b)});
+ $('platformSummary').textContent=groups.filter(p=>counts[p.id]).length+' PLATAFORMAS + PC / WEB';
 }
-function renderCategories(){
- const nav=$('categories');
- const entries=[['all','Todos'],...categories.map(c=>[c.id,labels[c.id]||c.name])];
- nav.replaceChildren();
- entries.forEach(([id,label])=>{const b=document.createElement('button');b.className='cat'+(id===category?' active':'');b.textContent=label;b.type='button';b.onclick=()=>{category=id;page=1;renderCategories();render()};nav.appendChild(b)});
-}
-function createCard(g){
- const card=document.createElement('article');card.className='game';
- const box=document.createElement('div');box.className='cover';
- const url=coverUrl(g);
- if(url){const img=document.createElement('img');img.src=url;img.alt='Capa de '+g.title;img.loading='lazy';img.onerror=()=>{img.remove();const f=document.createElement('div');f.className='no-cover';f.textContent=g.title;box.appendChild(f)};box.appendChild(img)}
- else{const f=document.createElement('div');f.className='no-cover';f.textContent=g.title;box.appendChild(f)}
- const info=document.createElement('div');info.className='game-info';
- const title=document.createElement('div');title.className='game-title';title.textContent=g.title;
- const cat=document.createElement('div');cat.className='meta';const found=categories.find(c=>c.id===g.category);cat.textContent=found?(labels[found.id]||found.name):'Jogo';
- const status=document.createElement('div');status.className='status'+(g.playable?'':' off');status.textContent=g.playable?'● Disponível para jogar':'● Sem link de jogo';
- const button=document.createElement('button');button.className='play';button.type='button';button.textContent=g.playable?'JOGAR':'INDISPONÍVEL';button.disabled=!g.playable;
- button.onclick=()=>{const p=(g.ports||[]).find(x=>x.play);if(p&&p.play)window.open(p.play,'_blank','noopener,noreferrer')};
- info.append(title,cat,status,button);card.append(box,info);return card;
-}
-function render(){
- const list=getFiltered(),totalPages=Math.max(1,Math.ceil(list.length/PAGE_SIZE));
- if(page>totalPages)page=totalPages;
- const start=(page-1)*PAGE_SIZE,items=list.slice(start,start+PAGE_SIZE);
- $('grid').replaceChildren(...items.map(createCard));
- $('empty').style.display=list.length?'none':'block';
- $('grid').style.display=list.length?'grid':'none';
- $('stats').textContent=games.length+' jogos · '+games.filter(g=>g.playable).length+' jogáveis';
- $('shown').textContent=list.length+' resultados';
- $('heading').textContent=category==='all'?'Todos os jogos':((categories.find(c=>c.id===category)||{}).name||'Jogos');
- $('pageLabel').textContent='Página '+page+' de '+totalPages;
- $('prev').disabled=page<=1;$('next').disabled=page>=totalPages;
-}
-$('search').addEventListener('input',e=>{query=e.target.value.trim().toLocaleLowerCase('pt-BR');page=1;render()});
-$('sort').addEventListener('change',e=>{sort=e.target.value;page=1;render()});
-$('prev').onclick=()=>{if(page>1){page--;render();window.scrollTo({top:0,behavior:'smooth'})}};
-$('next').onclick=()=>{page++;render();window.scrollTo({top:0,behavior:'smooth'})};
-async function init(){
- try{
-  const responses=await Promise.all([fetch(BASE+'browser-ports.json'),fetch(BASE+'game-art.json')]);
-  if(!responses[0].ok)throw new Error('Catálogo HTTP '+responses[0].status);
-  if(!responses[1].ok)throw new Error('Arquivo de capas HTTP '+responses[1].status);
-  const data=await responses[0].json();art=await responses[1].json();
-  games=Array.isArray(data.games)?data.games:[];categories=Array.isArray(data.categories)?data.categories:[];
-  if(!games.length)throw new Error('O catálogo veio vazio');
-  renderCategories();render();
- }catch(err){
-  $('stats').textContent='Erro ao carregar catálogo';
-  $('heading').textContent='Não foi possível carregar os jogos';
-  $('empty').textContent=err.message+' — atualize a página para tentar novamente.';
-  $('empty').style.display='block';$('grid').style.display='none';
-  console.error('RetroPorts:',err);
- }
-}
+function filtered(){let list=getPlatformGames().filter(g=>!query||g.title.toLocaleLowerCase('pt-BR').includes(query));if(sort==='az')list.sort((a,b)=>a.title.localeCompare(b.title,'pt-BR'));else if(sort==='za')list.sort((a,b)=>b.title.localeCompare(a.title,'pt-BR'));else list.sort((a,b)=>Number(!!b.featured)-Number(!!a.featured)||Number(!!b.playable)-Number(!!a.playable)||a.title.localeCompare(b.title,'pt-BR'));return list}
+function fallback(title){const el=document.createElement('div');el.className='cover-placeholder';el.textContent=title;return el}
+function card(g){const el=document.createElement('article');el.className='game';const box=document.createElement('div');box.className='cover';const src=cover(g);if(src){const im=document.createElement('img');im.src=src;im.alt='Capa '+g.title;im.loading='lazy';im.onerror=()=>{im.remove();box.append(fallback(g.title))};box.append(im)}else box.append(fallback(g.title));const body=document.createElement('div');body.className='game-body';const title=document.createElement('div');title.className='game-title';title.textContent=g.title;const p=document.createElement('div');p.className='game-platform';const grp=groups.find(x=>x.id===groupFor(g));p.textContent=grp?grp.sub:'PC / BROWSER';const state=document.createElement('div');state.className='game-state'+(g.playable?'':' off');state.textContent=g.playable?'LINK DISPONÍVEL':'SEM LINK DIRETO';const btn=document.createElement('button');btn.className='play';btn.type='button';btn.disabled=!g.playable;btn.textContent=g.playable?'ABRIR JOGO':'INDISPONÍVEL';btn.onclick=()=>{const target=(g.ports||[]).find(x=>x.play);if(target?.play)window.open(target.play,'_blank','noopener,noreferrer')};body.append(title,p,state,btn);el.append(box,body);return el}
+function render(){const list=filtered(),pages=Math.max(1,Math.ceil(list.length/PAGE));page=Math.min(page,pages);const part=list.slice((page-1)*PAGE,page*PAGE);$('grid').replaceChildren(...part.map(card));$('grid').style.display=list.length?'grid':'none';$('empty').style.display=list.length?'none':'block';$('resultCount').textContent=list.length+' RESULTADOS';$('libraryTitle').textContent=platform==='all'?'Biblioteca completa':platform==='pc'?'PC & Browser':(groups.find(x=>x.id===platform)?.name||'Plataforma');$('libraryMeta').textContent='PÁGINA '+page+' DE '+pages;$('pageInfo').textContent=page+' / '+pages;$('prev').disabled=page===1;$('next').disabled=page===pages}
+$('search').addEventListener('input',e=>{query=e.target.value.trim().toLocaleLowerCase('pt-BR');page=1;render()});$('sort').addEventListener('change',e=>{sort=e.target.value;page=1;render()});$('prev').onclick=()=>{if(page>1){page--;render();scrollTo({top:0,behavior:'smooth'})}};$('next').onclick=()=>{page++;render();scrollTo({top:0,behavior:'smooth'})};
+async function init(){try{const [c,a]=await Promise.all([fetch(DATA+'browser-ports.json'),fetch(DATA+'game-art.json')]);if(!c.ok)throw Error('Catálogo HTTP '+c.status);if(!a.ok)throw Error('Mapeamento de capas HTTP '+a.status);const d=await c.json();art=await a.json();games=d.games||[];categories=d.categories||[];if(!games.length)throw Error('Catálogo vazio');drawPlatforms();render()}catch(e){$('platformSummary').textContent='ERRO AO CARREGAR';$('libraryTitle').textContent='Não foi possível abrir a biblioteca';$('empty').textContent=e.message;$('empty').style.display='block';console.error(e)}}
 init();
 })();
-</script>
-</body>
-</html>
+</script></body></html>
