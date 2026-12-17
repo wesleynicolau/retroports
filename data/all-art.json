@@ -8,19 +8,22 @@
     "url": "https://images.launchbox-app.com/1ec3f3c0-bb6d-4c63-9c6f-59d6a93e74d5.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "b"
+    "matchedTitle": "b",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/817.png"
   },
   "a-dance-of-fire-and-ice": {
     "url": "https://images.launchbox-app.com/c9a1aa0e-91c5-49ca-998b-0de70d8dd3d5.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "A Dance of Fire and Ice"
+    "matchedTitle": "A Dance of Fire and Ice",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/59.png"
   },
   "amanda-the-adventurer": {
     "url": "https://images.launchbox-app.com/88df8ea4-1fb2-45fa-96e5-82bdc4dbcd9e.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Amanda the Adventurer"
+    "matchedTitle": "Amanda the Adventurer",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/450.png"
   },
   "ambidextro": {
     "url": "https://images.launchbox-app.com/0b3d2658-55a6-4984-8fa6-10e9e4525915.jpg",
@@ -44,7 +47,8 @@
     "url": "https://images.launchbox-app.com/3cb1dcc2-24ac-44a5-b652-ed8cc654e840.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Andy's Apple Farm"
+    "matchedTitle": "Andy's Apple Farm",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/426.png"
   },
   "angry-birds-2": {
     "url": "https://images.launchbox-app.com/830d539d-9ba9-4ac4-9b89-7d208b38f5bc.jpg",
@@ -56,13 +60,15 @@
     "url": "https://images.launchbox-app.com/2e729bee-d4de-43a2-8ac2-89a36e2cb4dd.jpg",
     "source": "LaunchBox",
     "platform": "Nintendo GameCube",
-    "matchedTitle": "Animal Crossing"
+    "matchedTitle": "Animal Crossing",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/828.png"
   },
   "antonblast": {
     "url": "https://images.launchbox-app.com/562e1eb3-0a11-4242-bc6c-8749d6788318.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Antonblast"
+    "matchedTitle": "Antonblast",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/711.png"
   },
   "apotheon": {
     "url": "https://images.launchbox-app.com/dda9a13a-d67d-4966-94c3-c59c277d19c5.jpg",
@@ -104,7 +110,8 @@
     "url": "https://images.launchbox-app.com/8dd9d25b-0081-4bd3-8a01-87516293b454.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Bad Piggies"
+    "matchedTitle": "Bad Piggies",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/752.png"
   },
   "balatro": {
     "url": "https://images.launchbox-app.com/4a657bc6-7b4e-4dd2-871f-317986f5ea7f.jpg",
@@ -116,13 +123,15 @@
     "url": "https://images.launchbox-app.com/4e2133b9-e1b7-4344-ad70-90a83c6c2280.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Baldi's Basics Classic Remastered"
+    "matchedTitle": "Baldi's Basics Classic Remastered",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/466.png"
   },
   "baldi-s-basics-plus": {
     "url": "https://images.launchbox-app.com/4a2caba9-0a61-4b15-9ab0-d79d3d49a50c.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Baldi's Basics Plus"
+    "matchedTitle": "Baldi's Basics Plus",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/467.png"
   },
   "battle-city": {
     "url": "https://images.launchbox-app.com/f6781843-888b-4044-813c-73f14806afb7.jpg",
@@ -140,7 +149,8 @@
     "url": "https://images.launchbox-app.com/2e0f2965-24a8-4b8e-af4e-2fbc33d3e941.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Bendy and the Ink Machine"
+    "matchedTitle": "Bendy and the Ink Machine",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/215.png"
   },
   "beneath-a-steel-sky": {
     "url": "https://images.launchbox-app.com/c8fcc578-33cf-42a6-9c33-af1387dc9cef.jpg",
@@ -170,7 +180,8 @@
     "url": "https://images.launchbox-app.com/5a4f3ae8-edfe-4d8d-b7bd-2c85bcf5be64.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Brotato"
+    "matchedTitle": "Brotato",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/723.png"
   },
   "brutal-doom": {
     "url": "https://images.launchbox-app.com/2967a7bf-b053-4e59-8ed7-c407d28cd381.jpg",
@@ -188,7 +199,8 @@
     "url": "https://images.launchbox-app.com/aa8f8fff-7492-4139-be0c-5b37a67c2ad6.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Buckshot Roulette"
+    "matchedTitle": "Buckshot Roulette",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/205.png"
   },
   "caesar-ii": {
     "url": "https://images.launchbox-app.com/91fa830b-8b05-4bca-ab6c-0e5399f6af59.jpg",
@@ -218,7 +230,8 @@
     "url": "https://images.launchbox-app.com/cf554b76-9d00-4a28-9373-888031f04b18.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Castle Crashers"
+    "matchedTitle": "Castle Crashers",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/880.png"
   },
   "cat-goes-fishing": {
     "url": "https://images.launchbox-app.com/1141a02a-a824-47a3-95d9-6fc17f92c4de.jpg",
@@ -230,13 +243,15 @@
     "url": "https://images.launchbox-app.com/0fac2729-9161-4385-b863-054041be49d9.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Cave Story"
+    "matchedTitle": "Cave Story",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/632.png"
   },
   "celeste": {
     "url": "https://images.launchbox-app.com/r2_f33e35c4-125e-4d7e-91cb-786c8ffab02b.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Celeste"
+    "matchedTitle": "Celeste",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/623.png"
   },
   "celeste-64": {
     "url": "https://images.launchbox-app.com/75dcebd6-238c-43ce-bb5c-dbaca6fcf6a2.jpg",
@@ -254,19 +269,22 @@
     "url": "https://images.launchbox-app.com/8948ff93-06a2-439b-98b7-6aad53a7a13f.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Cheese Rolling"
+    "matchedTitle": "Cheese Rolling",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/762.png"
   },
   "christmas-massacre": {
     "url": "https://images.launchbox-app.com/r2_f118e555-0859-4a93-94c3-1b43363c79bd.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Christmas Massacre"
+    "matchedTitle": "Christmas Massacre",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/734.png"
   },
   "class-of-09": {
     "url": "https://images.launchbox-app.com/37f5eb68-2d88-4d30-b4c6-094590aebd9f.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Class of '09"
+    "matchedTitle": "Class of '09",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/259.png"
   },
   "class-of-09-the-re-up": {
     "url": "https://images.launchbox-app.com/b24c7926-46b6-4125-9d61-b149847c4769.png",
@@ -284,19 +302,22 @@
     "url": "https://images.launchbox-app.com/r2_44a91ede-e867-456b-9130-40db4158e6e9.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "CloverPit"
+    "matchedTitle": "CloverPit",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/716.png"
   },
   "clustertruck": {
     "url": "https://images.launchbox-app.com/089f0320-436c-45c8-9aa1-3f0a323237ff.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Clustertruck"
+    "matchedTitle": "Clustertruck",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/848.png"
   },
   "command-conquer": {
     "url": "https://images.launchbox-app.com/3c69f777-6de0-44e8-a4e3-99af1be37375.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Command & Conquer: Special Gold Edition"
+    "matchedTitle": "Command & Conquer: Special Gold Edition",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/773.png"
   },
   "command-conquer-generals": {
     "url": "https://images.launchbox-app.com/300d536d-7174-49e5-b975-a2d75612e8c3.jpg",
@@ -362,19 +383,22 @@
     "url": "https://images.launchbox-app.com/7fa81267-22d6-4f93-a7fb-dcd3951aed0d.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Cruelty Squad"
+    "matchedTitle": "Cruelty Squad",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/825.png"
   },
   "cuphead": {
     "url": "https://images.launchbox-app.com/d844ba76-c5cd-462a-92e1-279a1be181a6.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Cuphead: 'Don't Deal with the Devil'"
+    "matchedTitle": "Cuphead: 'Don't Deal with the Devil'",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/465.png"
   },
   "cut-the-rope": {
     "url": "https://images.launchbox-app.com/08915522-7d80-4dec-aae3-feaee12e112a.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Cut the Rope"
+    "matchedTitle": "Cut the Rope",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/212.png"
   },
   "cyberpunk-2077": {
     "url": "https://images.launchbox-app.com/f6fc9d0d-fae0-4831-8344-c907e4e3d064.jpg",
@@ -416,7 +440,8 @@
     "url": "https://images.launchbox-app.com/f7214bef-563f-41fa-8dbf-988094f27711.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Dice A Million"
+    "matchedTitle": "Dice A Million",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/759.png"
   },
   "dictators-no-peace-countryballs": {
     "url": "https://images.launchbox-app.com/532d7cff-bca3-4b8c-b2aa-c74498e751ab.jpg",
@@ -446,13 +471,15 @@
     "url": "https://images.launchbox-app.com/258bdb6e-5e7d-4d08-8700-e5794c8a35d7.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "DOOM"
+    "matchedTitle": "DOOM",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/203.png"
   },
   "doom-3": {
     "url": "https://images.launchbox-app.com/88abed5d-2190-4821-b418-48055764c0f0.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "DOOM 3"
+    "matchedTitle": "DOOM 3",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/626.png"
   },
   "drascula-the-vampire-strikes-back": {
     "url": "https://images.launchbox-app.com/86984fee-1667-47f0-bdd5-3fa592402e0a.jpg",
@@ -506,13 +533,15 @@
     "url": "https://images.launchbox-app.com/411b162a-bc6f-4f81-bed1-842301786c3a.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Endoparasitic"
+    "matchedTitle": "Endoparasitic",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/286.png"
   },
   "fallout": {
     "url": "https://images.launchbox-app.com/521a0cbd-9a0c-45a2-82bf-56c392325083.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Fallout: A Post Nuclear Role Playing Game"
+    "matchedTitle": "Fallout: A Post Nuclear Role Playing Game",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/585.png"
   },
   "fallout-2": {
     "url": "https://images.launchbox-app.com/bbdf71d0-44b6-48c5-9eea-4b10bd65f02f.jpg",
@@ -524,25 +553,29 @@
     "url": "https://images.launchbox-app.com/b697246c-bb3d-4727-8bfd-61bac1166837.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Fear & Hunger"
+    "matchedTitle": "Fear & Hunger",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/706.png"
   },
   "fear-hunger-2-termina": {
     "url": "https://images.launchbox-app.com/4f6a4ffb-40e3-4cfd-aaa3-67825bb6f26e.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Fear & Hunger 2: Termina"
+    "matchedTitle": "Fear & Hunger 2: Termina",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/794.png"
   },
   "fears-to-fathom-home-alone": {
     "url": "https://images.launchbox-app.com/be27f83b-a69f-4c89-b083-810a9a97088b.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Fears to Fathom: Home Alone"
+    "matchedTitle": "Fears to Fathom: Home Alone",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/460.png"
   },
   "feed-grow-fish": {
     "url": "https://images.launchbox-app.com/0dba1f1c-0e92-4109-97ca-c80cb2881b25.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Feed & Grow: Fish"
+    "matchedTitle": "Feed & Grow: Fish",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/881.png"
   },
   "fez": {
     "url": "https://images.launchbox-app.com/a4adb26f-2635-4702-bd24-170d6d640be9.jpg",
@@ -560,31 +593,36 @@
     "url": "https://images.launchbox-app.com/7cb3de04-624d-4c27-b6e6-31275010e507.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Five Nights at Candy's"
+    "matchedTitle": "Five Nights at Candy's",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/503.png"
   },
   "five-nights-at-freddy-s-2": {
     "url": "https://images.launchbox-app.com/c549db73-9c03-4736-9398-a00a653c51d7.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Five Nights at Freddy's 2"
+    "matchedTitle": "Five Nights at Freddy's 2",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/39.png"
   },
   "five-nights-at-freddy-s-3": {
     "url": "https://images.launchbox-app.com/e2ac97fe-2f6d-458e-8261-3124efbf4fb0.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Five Nights at Freddy's 3"
+    "matchedTitle": "Five Nights at Freddy's 3",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/40.png"
   },
   "five-nights-at-freddy-s-4": {
     "url": "https://images.launchbox-app.com/49f2bb51-38c5-435a-a140-40c8ac83f8d4.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Five Nights at Freddy's 4"
+    "matchedTitle": "Five Nights at Freddy's 4",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/41.png"
   },
   "five-nights-at-freddy-s-sister-location": {
     "url": "https://images.launchbox-app.com/8a030f5c-753b-44f0-a545-4bfba050959f.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Five Nights at Freddy's: Sister Location"
+    "matchedTitle": "Five Nights at Freddy's: Sister Location",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/185.png"
   },
   "flare": {
     "url": "https://images.launchbox-app.com/e2b50aaf-05a2-4dc8-b617-5aa5970cd2ad.jpg",
@@ -620,7 +658,8 @@
     "url": "https://images.launchbox-app.com/17137c50-537e-4e95-9683-aa0d549e31f3.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Gang Beasts"
+    "matchedTitle": "Gang Beasts",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/867.png"
   },
   "genital-jousting": {
     "url": "https://images.launchbox-app.com/r2_0f2a7828-b018-4cea-9879-16eebcbbff0d.jpg",
@@ -632,13 +671,15 @@
     "url": "https://images.launchbox-app.com/54230388-d3e1-441e-85a9-be14ad0848dd.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Geometry Dash"
+    "matchedTitle": "Geometry Dash",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/785.png"
   },
   "getting-over-it-with-bennett-foddy": {
     "url": "https://images.launchbox-app.com/0d4d3665-9359-4878-841a-47b67d552204.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Getting Over It with Bennett Foddy"
+    "matchedTitle": "Getting Over It with Bennett Foddy",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/557.png"
   },
   "golden-sun": {
     "url": "https://images.launchbox-app.com/71928d07-d46f-4d93-89a7-1dfc4758c233.jpg",
@@ -686,13 +727,15 @@
     "url": "https://images.launchbox-app.com/0427b3b9-7c4c-4093-8f9c-d5b5e904a689.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Granny"
+    "matchedTitle": "Granny",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/90.png"
   },
   "granny-3": {
     "url": "https://images.launchbox-app.com/49990732-ef7a-44dc-ac5e-3fe10b5802c2.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Granny 3"
+    "matchedTitle": "Granny 3",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/852.png"
   },
   "gravity-circuit": {
     "url": "https://images.launchbox-app.com/103f9e8f-fd00-4526-9b36-c6f0c76159c1.jpg",
@@ -716,7 +759,8 @@
     "url": "https://images.launchbox-app.com/37a79859-0f8f-4ec1-99d3-b545ac42b7bc.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Half-Life"
+    "matchedTitle": "Half-Life",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/262.png"
   },
   "half-life-2": {
     "url": "https://images.launchbox-app.com/55b16b69-ce21-4267-aca4-cb3f1cdc2e70.png",
@@ -728,7 +772,8 @@
     "url": "https://images.launchbox-app.com/7042a802-c595-443f-8561-560f3ebc0d02.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Half-Life: Opposing Force"
+    "matchedTitle": "Half-Life: Opposing Force",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/693.png"
   },
   "halo-combat-evolved": {
     "url": "https://images.launchbox-app.com/3c4cc1f6-051a-43f5-b904-b60eed55b074.jpg",
@@ -764,7 +809,8 @@
     "url": "https://images.launchbox-app.com/7c6f95ce-4f69-4afd-b598-82920ff75bc0.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Helltaker"
+    "matchedTitle": "Helltaker",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/790.png"
   },
   "heretic-hexen": {
     "url": "https://images.launchbox-app.com/r2_fd9f03a0-a683-4e68-a1e8-46fe5131d48c.jpg",
@@ -788,13 +834,15 @@
     "url": "https://images.launchbox-app.com/9efa2666-ba5a-42f0-93a6-15deb55fef37.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Hollow Knight"
+    "matchedTitle": "Hollow Knight",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/468.png"
   },
   "hollow-knight-silksong": {
     "url": "https://images.launchbox-app.com/83fed2a7-78ab-4302-acf4-a6fe71a211a1.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Hollow Knight: Silksong"
+    "matchedTitle": "Hollow Knight: Silksong",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/771.png"
   },
   "homeworld": {
     "url": "https://images.launchbox-app.com/65cf5fa5-ff65-4526-aa54-a7a86b7d5bec.jpg",
@@ -806,7 +854,8 @@
     "url": "https://images.launchbox-app.com/e5896ad4-7b36-43d1-861f-b68d437fbff7.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Hotline Miami"
+    "matchedTitle": "Hotline Miami",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/217.png"
   },
   "how-to-fish": {
     "url": "https://images.launchbox-app.com/1498051a-2476-4e99-b837-98378d2b5ef0.png",
@@ -824,19 +873,22 @@
     "url": "https://images.launchbox-app.com/97725048-1c23-4e1b-9265-2034d6bbfb45.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "I Wanna Be the Guy"
+    "matchedTitle": "I Wanna Be the Guy",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/834.png"
   },
   "in-stars-and-time": {
     "url": "https://images.launchbox-app.com/17da3347-422d-4cc7-ad6b-627e6fb76c46.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "In Stars and Time"
+    "matchedTitle": "In Stars and Time",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/667.png"
   },
   "inscryption": {
     "url": "https://images.launchbox-app.com/62ce7a3d-0311-405b-a1b1-8df191a343d7.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Inscryption"
+    "matchedTitle": "Inscryption",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/857.png"
   },
   "ioquake3": {
     "url": "https://images.launchbox-app.com/0689979f-061e-40e7-8c6b-a9670b2111fa.jpg",
@@ -848,7 +900,8 @@
     "url": "https://images.launchbox-app.com/99fff61f-5728-4630-8443-577e8b585686.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Iron Lung"
+    "matchedTitle": "Iron Lung",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/705.png"
   },
   "jagged-alliance-2": {
     "url": "https://images.launchbox-app.com/15590fd6-9824-4cd3-95fc-b1ee04e1b230.jpg",
@@ -866,19 +919,22 @@
     "url": "https://images.launchbox-app.com/34176ca8-b5a5-4e91-8620-8894b7d66665.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Jelly Drift"
+    "matchedTitle": "Jelly Drift",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/543.png"
   },
   "just-shapes-beats": {
     "url": "https://images.launchbox-app.com/r2_ee42dae4-aea7-489a-8a25-68b4fba169a7.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Just Shapes & Beats"
+    "matchedTitle": "Just Shapes & Beats",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/826.png"
   },
   "karlson": {
     "url": "https://images.launchbox-app.com/3ee58ac2-cd4e-4235-9175-645decb58438.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "KARLSON"
+    "matchedTitle": "KARLSON",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/542.png"
   },
   "keep-talking-and-nobody-explodes": {
     "url": "https://images.launchbox-app.com/addf9ca5-572b-4e91-9b7b-14457fc29844.jpg",
@@ -896,13 +952,15 @@
     "url": "https://images.launchbox-app.com/a25add76-2513-4060-810e-3b20042cb636.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Kindergarten"
+    "matchedTitle": "Kindergarten",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/445.png"
   },
   "kindergarten-2": {
     "url": "https://images.launchbox-app.com/2db263dc-866d-496c-a653-9d2629fcc26e.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Kindergarten 2"
+    "matchedTitle": "Kindergarten 2",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/446.png"
   },
   "kingdom-hearts-chain-of-memories": {
     "url": "https://images.launchbox-app.com/2461ecef-9ddd-498d-ae89-ec20dadbeff8.jpg",
@@ -944,7 +1002,8 @@
     "url": "https://images.launchbox-app.com/ac995535-ec0c-4be7-b935-6265a4ee933c.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Lethal Company"
+    "matchedTitle": "Lethal Company",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/865.png"
   },
   "limbo": {
     "url": "https://images.launchbox-app.com/ab66d49f-3452-4276-b166-f3035a2ac173.png",
@@ -962,7 +1021,8 @@
     "url": "https://images.launchbox-app.com/3f526d38-74f5-40ec-881f-73a800838cea.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Look Outside"
+    "matchedTitle": "Look Outside",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/649.png"
   },
   "luanti": {
     "url": "https://images.launchbox-app.com/92764e7d-7848-42e9-a49b-54cdf499a7b0.jpg",
@@ -992,13 +1052,15 @@
     "url": "https://images.launchbox-app.com/r2_db1f512b-81d2-488b-be2d-0aeb54c3f033.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Milk Inside a Bag of Milk Inside a Bag of Milk"
+    "matchedTitle": "Milk Inside a Bag of Milk Inside a Bag of Milk",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/650.png"
   },
   "milk-outside-a-bag-of-milk-outside-a-bag-of-milk": {
     "url": "https://images.launchbox-app.com/23f5b6d5-1464-4f86-8b4f-9cc18591b973.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Milk Outside a Bag of Milk Outside a Bag of Milk"
+    "matchedTitle": "Milk Outside a Bag of Milk Outside a Bag of Milk",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/651.png"
   },
   "mindustry": {
     "url": "https://images.launchbox-app.com/b843e555-7640-4306-a823-14c96a8e88b9.jpg",
@@ -1010,13 +1072,15 @@
     "url": "https://images.launchbox-app.com/7c56b521-38af-4f57-80e8-258a23939086.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Minecraft: Story Mode"
+    "matchedTitle": "Minecraft: Story Mode",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/882.png"
   },
   "miside": {
     "url": "https://images.launchbox-app.com/r2_42910337-cbc3-4330-863e-665367602135.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "MiSide"
+    "matchedTitle": "MiSide",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/814.png"
   },
   "moon": {
     "url": "https://images.launchbox-app.com/3f436dae-be3f-4b96-a005-2fdf9ffbd836.png",
@@ -1046,7 +1110,8 @@
     "url": "https://images.launchbox-app.com/bdf9fadf-0c6e-474d-910e-37c5bd9bfea6.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Needy Streamer Overload"
+    "matchedTitle": "Needy Streamer Overload",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/708.png"
   },
   "neverball": {
     "url": "https://images.launchbox-app.com/21dd38dc-9430-42ca-a2e4-b5ad7203b813.jpg",
@@ -1088,19 +1153,22 @@
     "url": "https://images.launchbox-app.com/4a495b63-bd24-4f36-8a92-b26fd47ae6a2.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Nubby's Number Factory"
+    "matchedTitle": "Nubby's Number Factory",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/517.png"
   },
   "need-for-speed-most-wanted": {
     "url": "https://images.launchbox-app.com/1ca80c9b-5ade-4655-93c4-3dab49b0e0e7.jpg",
     "source": "LaunchBox",
     "platform": "Sony Playstation 2",
-    "matchedTitle": "Need for Speed: Most Wanted"
+    "matchedTitle": "Need for Speed: Most Wanted",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/811.png"
   },
   "need-for-speed-underground-2": {
     "url": "https://images.launchbox-app.com/r2_a7b14bfb-8131-4924-b11e-99f6c88d56ad.png",
     "source": "LaunchBox",
     "platform": "Sony Playstation 2",
-    "matchedTitle": "Need for Speed: Underground 2"
+    "matchedTitle": "Need for Speed: Underground 2",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/812.png"
   },
   "new-super-mario-bros-wii": {
     "url": "https://images.launchbox-app.com/bb1e4403-13e8-4611-af08-d94083dbc230.png",
@@ -1118,13 +1186,15 @@
     "url": "https://images.launchbox-app.com/068f82fe-7a6c-4c22-9a88-8c5b8dbe3eec.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Omori"
+    "matchedTitle": "Omori",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/427.png"
   },
   "oneshot": {
     "url": "https://images.launchbox-app.com/6cd9cfcb-45d4-4be4-83f6-b170c1b23d72.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "OneShot"
+    "matchedTitle": "OneShot",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/622.png"
   },
   "oneshot-world-machine-edition": {
     "url": "https://images.launchbox-app.com/722c1451-01cd-49d5-ac8e-b70c7383cc54.jpg",
@@ -1172,13 +1242,15 @@
     "url": "https://images.launchbox-app.com/r2_709e95b5-9ad3-445f-b6d2-08c013c31fe1.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Peak"
+    "matchedTitle": "Peak",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/847.png"
   },
   "peaks-of-yore": {
     "url": "https://images.launchbox-app.com/41ec7d63-2471-4feb-a1b2-b0406c228a44.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Peaks of Yore"
+    "matchedTitle": "Peaks of Yore",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/717.png"
   },
   "people-playground": {
     "url": "https://images.launchbox-app.com/c94aa2d5-b0c5-4ece-a9c6-3e11a25050a7.jpg",
@@ -1220,7 +1292,8 @@
     "url": "https://images.launchbox-app.com/81dcad14-cf26-4ebb-9f85-ca21def26baa.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Pizza Tower"
+    "matchedTitle": "Pizza Tower",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/267.png"
   },
   "plague-inc-evolved": {
     "url": "https://images.launchbox-app.com/64ceabad-b8a0-46a7-ad05-c3189dabab93.png",
@@ -1238,13 +1311,15 @@
     "url": "https://images.launchbox-app.com/d8116e67-e783-480c-8e7e-38bf017880d7.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Plants vs. Zombies"
+    "matchedTitle": "Plants vs. Zombies",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/232.png"
   },
   "poke-mon-emerald": {
     "url": "https://images.launchbox-app.com/1fde111d-8805-47ba-af07-03b436e4dfde.jpg",
     "source": "LaunchBox",
     "platform": "Nintendo Game Boy Advance",
-    "matchedTitle": "Pokémon Emerald Version"
+    "matchedTitle": "Pokémon Emerald Version",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/506.png"
   },
   "portal": {
     "url": "https://images.launchbox-app.com/9d390cea-3fe1-49fd-ba38-fe1df3d254ba.jpg",
@@ -1262,7 +1337,8 @@
     "url": "https://images.launchbox-app.com/2110e7be-24bb-41d7-bd14-b58fab3a582d.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Power Hover"
+    "matchedTitle": "Power Hover",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/743.png"
   },
   "powermanga": {
     "url": "https://images.launchbox-app.com/6bba9f3e-0c3c-4378-b86e-0668c9cf6a36.jpg",
@@ -1316,13 +1392,15 @@
     "url": "https://images.launchbox-app.com/9a3c2f7f-4307-416f-bc1f-7e0700bd2e96.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Quake III Arena"
+    "matchedTitle": "Quake III Arena",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/263.png"
   },
   "r-e-p-o": {
     "url": "https://images.launchbox-app.com/b3c0945f-eeea-4b44-addc-e37d611cd1ea.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "R.E.P.O."
+    "matchedTitle": "R.E.P.O.",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/195.png"
   },
   "rabbids-go-home": {
     "url": "https://images.launchbox-app.com/63c95ee1-9da4-4501-a118-bd5aa073b52b.jpg",
@@ -1334,7 +1412,8 @@
     "url": "https://images.launchbox-app.com/7cfbbeb2-5990-434f-864a-5bb60d4ddb82.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Raft"
+    "matchedTitle": "Raft",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/457.png"
   },
   "rain-world": {
     "url": "https://images.launchbox-app.com/cb481b34-bde2-4e08-9e19-2f72bc5dd524.jpg",
@@ -1352,7 +1431,8 @@
     "url": "https://images.launchbox-app.com/08428314-0a71-415c-9a0e-d5561be20863.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Ravenfield"
+    "matchedTitle": "Ravenfield",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/854.png"
   },
   "rec-room": {
     "url": "https://images.launchbox-app.com/44591047-112d-4ad5-b497-f8145f2da7ec.jpg",
@@ -1424,7 +1504,8 @@
     "url": "https://images.launchbox-app.com/79c2c3bf-979e-4929-af11-dd827eb6341b.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "s.p.l.i.t"
+    "matchedTitle": "s.p.l.i.t",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/839.png"
   },
   "s-t-a-l-k-e-r-call-of-pripyat": {
     "url": "https://images.launchbox-app.com/60791842-f8eb-48f3-a7c3-da2c12d8d91a.jpg",
@@ -1436,7 +1517,8 @@
     "url": "https://images.launchbox-app.com/aa519edb-ed51-434e-9ee7-e97d957d98f4.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "SCP: Containment Breach"
+    "matchedTitle": "SCP: Containment Breach",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/853.png"
   },
   "shadow-warrior": {
     "url": "https://images.launchbox-app.com/71a264bf-89d1-4151-a612-021b89fbe5c0.png",
@@ -1484,25 +1566,29 @@
     "url": "https://images.launchbox-app.com/0fe8105a-c146-4ec4-befa-5e8594708d5d.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Slime Rancher"
+    "matchedTitle": "Slime Rancher",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/591.png"
   },
   "sonic-cd": {
     "url": "https://images.launchbox-app.com/9a367890-ab74-43e0-a72d-45bf993a21bd.jpg",
     "source": "LaunchBox",
     "platform": "Sega CD",
-    "matchedTitle": "Sonic CD"
+    "matchedTitle": "Sonic CD",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/589.png"
   },
   "sonic-mania": {
     "url": "https://images.launchbox-app.com/r2_6fcfa426-f9f7-4e9a-bcb2-cf1b29a8820a.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Sonic Mania"
+    "matchedTitle": "Sonic Mania",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/590.png"
   },
   "sonic-robo-blast-2": {
     "url": "https://images.launchbox-app.com/5474b8a6-67c6-4b82-83ec-613a68751e47.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Sonic Robo Blast 2"
+    "matchedTitle": "Sonic Robo Blast 2",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/770.png"
   },
   "sonic-robo-blast-2-kart": {
     "url": "https://images.launchbox-app.com/f16f1455-4c6c-4fc7-9b56-1a46445cff97.png",
@@ -1532,19 +1618,22 @@
     "url": "https://images.launchbox-app.com/8cdaba1d-28e1-4762-b266-31cbf352ad8d.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Sonic.EXE"
+    "matchedTitle": "Sonic.EXE",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/606.png"
   },
   "spaceflight-simulator": {
     "url": "https://images.launchbox-app.com/6186eb9e-65e5-4f28-87fc-822c754a3246.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Spaceflight Simulator"
+    "matchedTitle": "Spaceflight Simulator",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/808.png"
   },
   "spelunky-classic-hd": {
     "url": "https://images.launchbox-app.com/d96c2b31-937a-4b95-b56d-6863e4b181de.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Spelunky Classic"
+    "matchedTitle": "Spelunky Classic",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/635.png"
   },
   "srb2-kart": {
     "url": "https://images.launchbox-app.com/f16f1455-4c6c-4fc7-9b56-1a46445cff97.png",
@@ -1580,7 +1669,8 @@
     "url": "https://images.launchbox-app.com/1f51c08a-3c0c-48ea-82a5-810454b95c87.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Stardew Valley"
+    "matchedTitle": "Stardew Valley",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/789.png"
   },
   "starfighter": {
     "url": "https://images.launchbox-app.com/305eeb39-c4ea-45db-87ad-afcd83fc418d.jpg",
@@ -1598,13 +1688,15 @@
     "url": "https://images.launchbox-app.com/7626b423-054f-4261-9fba-16067cf1e9a3.jpg",
     "source": "LaunchBox",
     "platform": "Nintendo 64",
-    "matchedTitle": "Super Mario 64"
+    "matchedTitle": "Super Mario 64",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/588.png"
   },
   "super-mario-bros-remastered": {
     "url": "https://images.launchbox-app.com/r2_5fdec2a8-e82e-4ec1-afeb-5a1833ac8d67.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Super Mario Bros. Remastered"
+    "matchedTitle": "Super Mario Bros. Remastered",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/736.png"
   },
   "super-mario-galaxy": {
     "url": "https://images.launchbox-app.com/7a1a4534-4a67-468d-b218-397293981bf5.jpg",
@@ -1670,7 +1762,8 @@
     "url": "https://images.launchbox-app.com/r2_b1940333-c987-461f-88bf-5cbc63bd24d8.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "20 Minutes Till Dawn"
+    "matchedTitle": "20 Minutes Till Dawn",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/819.png"
   },
   "3d-pinball-for-windows-space-cadet": {
     "url": "https://images.launchbox-app.com/a39a82e4-5c76-4daa-b9d1-0a70bb917883.jpg",
@@ -1694,19 +1787,22 @@
     "url": "https://images.launchbox-app.com/fdf89705-e953-4f79-94f7-ab5df702207c.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Tattletail"
+    "matchedTitle": "Tattletail",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/607.png"
   },
   "team-fortress-2": {
     "url": "https://images.launchbox-app.com/a5db7d43-bdb4-4e34-a61e-582b39fc653a.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Team Fortress 2"
+    "matchedTitle": "Team Fortress 2",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/866.png"
   },
   "terraria": {
     "url": "https://images.launchbox-app.com/4cb9edd8-e68f-4823-83e9-074b08216859.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Terraria"
+    "matchedTitle": "Terraria",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/669.png"
   },
   "the-legend-of-zelda-a-link-to-the-past": {
     "url": "https://images.launchbox-app.com/r2_689c3eda-bd3b-452d-997c-c25b5335656e.jpg",
@@ -1748,19 +1844,22 @@
     "url": "https://images.launchbox-app.com/eb05f0ed-98d5-4451-b800-81cf957af032.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Totally Accurate Battle Simulator"
+    "matchedTitle": "Totally Accurate Battle Simulator",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/827.png"
   },
   "touhou-mother": {
     "url": "https://images.launchbox-app.com/d0f93b22-80a1-4b15-b1d3-79278232ba2c.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Touhou Mother"
+    "matchedTitle": "Touhou Mother",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/523.png"
   },
   "trees-hate-you": {
     "url": "https://images.launchbox-app.com/ca4ef085-c7cb-4287-ba75-351360121ab9.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Trees Hate You"
+    "matchedTitle": "Trees Hate You",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/801.png"
   },
   "tremulous": {
     "url": "https://images.launchbox-app.com/r2_8a8c4b0a-da3d-4b74-bf11-70154edf247a.png",
@@ -1784,7 +1883,8 @@
     "url": "https://images.launchbox-app.com/39476f77-f4f3-4b74-ba98-9cd47c85473f.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Ultrakill"
+    "matchedTitle": "Ultrakill",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/196.png"
   },
   "undertale": {
     "url": "https://images.launchbox-app.com/10101d58-5193-4096-8446-21a99b78aa9a.png",
@@ -1796,7 +1896,8 @@
     "url": "https://images.launchbox-app.com/bc71baaf-b936-42c3-9858-eeb65a51b54f.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Undertale Yellow"
+    "matchedTitle": "Undertale Yellow",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/456.png"
   },
   "unreal": {
     "url": "https://images.launchbox-app.com/0dd7a06a-9dbd-4d73-b691-ef665ea2acfc.jpg",
@@ -1820,7 +1921,8 @@
     "url": "https://images.launchbox-app.com/07ede4ef-4a02-4bc9-8d1a-ad763ceb8579.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Untitled Goose Game"
+    "matchedTitle": "Untitled Goose Game",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/718.png"
   },
   "urban-terror": {
     "url": "https://images.launchbox-app.com/f3f45f0c-782c-42a4-8ea5-980718d9b6b5.png",
@@ -1862,7 +1964,8 @@
     "url": "https://images.launchbox-app.com/e547da6e-4fc0-438a-9728-8fdfdd24ed18.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Who's Your Daddy?"
+    "matchedTitle": "Who's Your Daddy?",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/791.png"
   },
   "wipeout": {
     "url": "https://images.launchbox-app.com/a3237ca7-ea6d-4521-9078-2133a6a4e7ee.png",
@@ -1874,7 +1977,8 @@
     "url": "https://images.launchbox-app.com/3b38bc4f-6fb0-47ef-970f-efa07e1a2fc8.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Wolfenstein 3D"
+    "matchedTitle": "Wolfenstein 3D",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/874.png"
   },
   "worldbox": {
     "url": "https://images.launchbox-app.com/762fc7b9-1c53-404a-8405-ec7a2827dd45.jpg",
@@ -1898,19 +2002,22 @@
     "url": "https://images.launchbox-app.com/8b74f858-9814-4981-bd80-acad3e9c0f68.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Yandere Simulator"
+    "matchedTitle": "Yandere Simulator",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/554.png"
   },
   "your-only-move-is-hustle": {
     "url": "https://images.launchbox-app.com/5cc1516f-12ef-4975-9d6e-1a8211a09c78.png",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Your Only Move Is Hustle"
+    "matchedTitle": "Your Only Move Is Hustle",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/776.png"
   },
   "yume-nikki": {
     "url": "https://images.launchbox-app.com/63d62662-e379-4367-b1c1-630826d4768c.jpg",
     "source": "LaunchBox",
     "platform": "Windows",
-    "matchedTitle": "Yume Nikki"
+    "matchedTitle": "Yume Nikki",
+    "fallbackUrl": "https://raw.githubusercontent.com/gn-math/covers/main/433.png"
   },
   "zelda-ii-the-adventure-of-link": {
     "url": "https://images.launchbox-app.com/r2_b3560859-45c8-4bfe-b11d-d8fdcda68417.jpg",
