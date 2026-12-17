@@ -1,0 +1,230 @@
+{
+  "diddy-kong-racing": {
+    "url": "https://images.launchbox-app.com/52b8fb58-017b-4273-adaa-f3cb823529b0.jpg",
+    "source": "LaunchBox",
+    "platform": "Nintendo 64",
+    "matchedTitle": "Diddy Kong Racing"
+  },
+  "dragon-ball-z-budokai-tenkaichi-3": {
+    "url": "https://images.launchbox-app.com/d764b840-eab1-4605-9fc8-f1dfdf166700.jpg",
+    "source": "LaunchBox",
+    "platform": "Sony Playstation 2",
+    "matchedTitle": "Dragon Ball Z: Budokai Tenkaichi 3"
+  },
+  "endless-sky": {
+    "url": "https://images.launchbox-app.com/743fa9bb-6152-48ce-bcbd-84cab71dde0b.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Endless Sky"
+  },
+  "endoparasitic": {
+    "url": "https://images.launchbox-app.com/411b162a-bc6f-4f81-bed1-842301786c3a.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Endoparasitic"
+  },
+  "fallout": {
+    "url": "https://images.launchbox-app.com/521a0cbd-9a0c-45a2-82bf-56c392325083.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Fallout: A Post Nuclear Role Playing Game"
+  },
+  "fallout-2": {
+    "url": "https://images.launchbox-app.com/bbdf71d0-44b6-48c5-9eea-4b10bd65f02f.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Fallout 2: A Post Nuclear Role Playing Game"
+  },
+  "fear-hunger": {
+    "url": "https://images.launchbox-app.com/b697246c-bb3d-4727-8bfd-61bac1166837.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Fear & Hunger"
+  },
+  "fear-hunger-2-termina": {
+    "url": "https://images.launchbox-app.com/4f6a4ffb-40e3-4cfd-aaa3-67825bb6f26e.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Fear & Hunger 2: Termina"
+  },
+  "fears-to-fathom-home-alone": {
+    "url": "https://images.launchbox-app.com/be27f83b-a69f-4c89-b083-810a9a97088b.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Fears to Fathom: Home Alone"
+  },
+  "feed-grow-fish": {
+    "url": "https://images.launchbox-app.com/0dba1f1c-0e92-4109-97ca-c80cb2881b25.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Feed & Grow: Fish"
+  },
+  "fez": {
+    "url": "https://images.launchbox-app.com/a4adb26f-2635-4702-bd24-170d6d640be9.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Fez"
+  },
+  "fifa-street-2": {
+    "url": "https://images.launchbox-app.com/f5699956-25f7-4478-824c-41ca6ca69144.jpg",
+    "source": "LaunchBox",
+    "platform": "Sony Playstation 2",
+    "matchedTitle": "FIFA Street 2"
+  },
+  "five-nights-at-candy-s": {
+    "url": "https://images.launchbox-app.com/7cb3de04-624d-4c27-b6e6-31275010e507.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Five Nights at Candy's"
+  },
+  "five-nights-at-freddy-s-2": {
+    "url": "https://images.launchbox-app.com/c549db73-9c03-4736-9398-a00a653c51d7.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Five Nights at Freddy's 2"
+  },
+  "five-nights-at-freddy-s-3": {
+    "url": "https://images.launchbox-app.com/e2ac97fe-2f6d-458e-8261-3124efbf4fb0.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Five Nights at Freddy's 3"
+  },
+  "five-nights-at-freddy-s-4": {
+    "url": "https://images.launchbox-app.com/49f2bb51-38c5-435a-a140-40c8ac83f8d4.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Five Nights at Freddy's 4"
+  },
+  "five-nights-at-freddy-s-sister-location": {
+    "url": "https://images.launchbox-app.com/8a030f5c-753b-44f0-a545-4bfba050959f.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Five Nights at Freddy's: Sister Location"
+  },
+  "flare": {
+    "url": "https://images.launchbox-app.com/e2b50aaf-05a2-4dc8-b617-5aa5970cd2ad.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Flare"
+  },
+  "flashpoint-archive": {
+    "url": "https://images.launchbox-app.com/r2_30d783b3-1b17-4c7d-8cb1-321ba1d7e101.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Flashpoint"
+  },
+  "flight-of-the-amazon-queen": {
+    "url": "https://images.launchbox-app.com/541911c8-8eb3-49d4-bccd-f8ccef1b1dbd.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Flight of the Amazon Queen"
+  },
+  "freeciv": {
+    "url": "https://images.launchbox-app.com/0e514401-fe0b-41de-af86-63b005b00ff0.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Freeciv"
+  },
+  "freegish": {
+    "url": "https://images.launchbox-app.com/8501646d-2438-4f30-9f0f-2c769423fe7b.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "FreeGish"
+  },
+  "gang-beasts": {
+    "url": "https://images.launchbox-app.com/17137c50-537e-4e95-9683-aa0d549e31f3.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Gang Beasts"
+  },
+  "genital-jousting": {
+    "url": "https://images.launchbox-app.com/r2_0f2a7828-b018-4cea-9879-16eebcbbff0d.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Genital Jousting"
+  },
+  "geometry-dash": {
+    "url": "https://images.launchbox-app.com/54230388-d3e1-441e-85a9-be14ad0848dd.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Geometry Dash"
+  },
+  "getting-over-it-with-bennett-foddy": {
+    "url": "https://images.launchbox-app.com/0d4d3665-9359-4878-841a-47b67d552204.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Getting Over It with Bennett Foddy"
+  },
+  "golden-sun": {
+    "url": "https://images.launchbox-app.com/71928d07-d46f-4d93-89a7-1dfc4758c233.jpg",
+    "source": "LaunchBox",
+    "platform": "Nintendo Game Boy Advance",
+    "matchedTitle": "Golden Sun"
+  },
+  "goldeneye-007": {
+    "url": "https://images.launchbox-app.com/f8f2645f-4539-41e5-859c-7a0df39a6c8e.jpg",
+    "source": "LaunchBox",
+    "platform": "Nintendo 64",
+    "matchedTitle": "GoldenEye 007"
+  },
+  "gran-turismo-2": {
+    "url": "https://images.launchbox-app.com/e96597d2-ad89-4914-beeb-5c2ea230679e.jpg",
+    "source": "LaunchBox",
+    "platform": "Sony Playstation",
+    "matchedTitle": "Gran Turismo 2"
+  },
+  "grand-theft-auto-2": {
+    "url": "https://images.launchbox-app.com/r2_b95e6c59-e1bb-41fe-9439-fc5dc2087aa7.jpg",
+    "source": "LaunchBox",
+    "platform": "Sony Playstation",
+    "matchedTitle": "Grand Theft Auto 2"
+  },
+  "grand-theft-auto-iii": {
+    "url": "https://images.launchbox-app.com/cf73a1a9-002f-4513-b9ef-c575adf8b683.jpg",
+    "source": "LaunchBox",
+    "platform": "Sony Playstation 2",
+    "matchedTitle": "Grand Theft Auto III"
+  },
+  "grand-theft-auto-chinatown-wars": {
+    "url": "https://images.launchbox-app.com/ee437ed9-6036-495a-9d92-c4fbad01e609.jpg",
+    "source": "LaunchBox",
+    "platform": "Sony PSP",
+    "matchedTitle": "Grand Theft Auto: Chinatown Wars"
+  },
+  "grand-theft-auto-vice-city": {
+    "url": "https://images.launchbox-app.com/9ab89a02-8481-495f-b16b-f669573a34a0.jpg",
+    "source": "LaunchBox",
+    "platform": "Sony Playstation 2",
+    "matchedTitle": "Grand Theft Auto: Vice City"
+  },
+  "granny": {
+    "url": "https://images.launchbox-app.com/0427b3b9-7c4c-4093-8f9c-d5b5e904a689.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Granny"
+  },
+  "granny-3": {
+    "url": "https://images.launchbox-app.com/49990732-ef7a-44dc-ac5e-3fe10b5802c2.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Granny 3"
+  },
+  "gravity-circuit": {
+    "url": "https://images.launchbox-app.com/103f9e8f-fd00-4526-9b36-c6f0c76159c1.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Gravity Circuit"
+  },
+  "gta-v": {
+    "url": "https://images.launchbox-app.com/1d9ddd4d-98d8-486b-af72-df451f877080.jpg",
+    "source": "LaunchBox",
+    "platform": "Sony Playstation 3",
+    "matchedTitle": "Grand Theft Auto V Legacy"
+  },
+  "gta-vice-city": {
+    "url": "https://images.launchbox-app.com/3a063393-0409-4fd4-9495-cd56f2df14a6.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Grand Theft Auto: Vice City"
+  }
+}
