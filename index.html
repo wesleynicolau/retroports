@@ -1,77 +1,83 @@
 <!doctype html>
-<html lang="pt-BR"><head>
+<html lang="pt-BR">
+<head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#080b12"><meta name="description" content="RetroPorts — sua biblioteca de jogos no estilo console.">
-<title>RetroPorts</title>
+<meta name="theme-color" content="#080b12"><meta name="description" content="RetroPorts — sua coleção de jogos em uma experiência de console.">
+<title>RETROPORTS — Game Library</title>
 <style>
-:root{color-scheme:dark;--blue:#2494ff;--white:#f6f7fa;--muted:#aeb8c6}
-*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#070a10;color:var(--white);font-family:Arial,Helvetica,sans-serif}body{overflow:hidden}button,input{font:inherit}button{color:inherit;cursor:pointer}
-#app{position:relative;width:100%;height:100dvh;min-height:540px;overflow:hidden;background:#080b12}
-#backdrop{position:absolute;inset:-45px;background:radial-gradient(ellipse at 76% 28%,#174d78 0%,transparent 38%),radial-gradient(ellipse at 20% 75%,#48265f 0%,transparent 42%),linear-gradient(125deg,#101d34 0%,#172c49 48%,#090d18 100%);background-position:center 30%;background-size:cover;filter:blur(24px) brightness(.78) saturate(1.08);transform:scale(1.12);opacity:1;transition:background-image .4s}
-#veil{position:absolute;inset:0;background:linear-gradient(90deg,#080b12e8 0%,#080b1299 42%,#080b1240 100%),linear-gradient(0deg,#070a10 0%,#070a10e8 18%,transparent 62%),linear-gradient(180deg,#05070cc9,transparent 32%)}
-header{position:absolute;z-index:5;left:0;right:0;top:0;height:76px;padding:0 3.5vw;display:flex;align-items:center;gap:38px;background:linear-gradient(#05070bd9,transparent)}
-.brand{font-size:18px;font-weight:900;letter-spacing:2.5px;white-space:nowrap}.brand span{color:#69b7ff}
-nav{display:flex;align-items:center;gap:clamp(13px,2vw,28px);overflow:auto;scrollbar-width:none;white-space:nowrap}nav::-webkit-scrollbar{display:none}
-nav button{border:0;background:none;padding:9px 2px;color:#c1c9d4;font-size:11px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;opacity:.8}
-nav button.active{opacity:1;color:white;border-bottom:3px solid var(--blue)}
-.user{margin-left:auto;font-size:11px;color:#d9e1eb;white-space:nowrap}
-#hero{position:absolute;z-index:2;left:6vw;top:18%;width:min(460px,43vw);pointer-events:none;text-shadow:0 3px 22px #000}
-#eyebrow{font-size:10px;color:#9bcfff;letter-spacing:2.6px;text-transform:uppercase;font-weight:bold;margin-bottom:12px}
-#title{font-size:clamp(32px,4.5vw,62px);line-height:.98;letter-spacing:-2px;margin:0 0 14px}
-#desc{max-width:400px;color:#d1d8e2;font-size:14px;line-height:1.55;margin:0 0 20px}
-#hero button{pointer-events:auto;border:0;border-radius:3px;padding:12px 20px;background:#f4f6f9;color:#10141b;font-size:11px;font-weight:900;letter-spacing:.5px;margin-right:8px}
-#hero button.secondary{background:#ffffff20;color:#fff;border:1px solid #ffffff55}
-#hero button:disabled{opacity:.45;cursor:not-allowed}
-#featuredArt{position:absolute;z-index:1;right:8%;top:11%;height:49%;max-width:39vw;max-height:470px;object-fit:contain;filter:drop-shadow(0 24px 55px #000d);opacity:0;transition:opacity .25s,transform .3s}
-#featuredArt.visible{opacity:.96}
-#shelfWrap{position:absolute;z-index:3;left:0;right:0;bottom:11%;padding-left:3vw}
-#shelfLabel{font-size:10px;letter-spacing:2px;color:#cbd3dd;text-transform:uppercase;margin:0 0 12px 4px}
-#shelf{display:flex;align-items:center;gap:13px;overflow-x:auto;scrollbar-width:none;padding:12px 5vw 18px 5px;scroll-behavior:smooth;scroll-snap-type:x mandatory}
-#shelf::-webkit-scrollbar{display:none}
-.game{position:relative;flex:0 0 clamp(115px,11.3vw,174px);aspect-ratio:1/1.13;border:1px solid #ffffff25;background:#101a29;padding:0;opacity:.76;transform:scale(.91);transition:transform .2s,opacity .2s,border .2s,box-shadow .2s;scroll-snap-align:center;overflow:hidden}
-.game img{width:100%;height:100%;display:block;object-fit:cover}
-.game .name{position:absolute;bottom:0;left:0;right:0;text-align:left;padding:25px 8px 7px;font-size:10px;font-weight:bold;background:linear-gradient(transparent,#03060de8);white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
-.game.selected{opacity:1;transform:none;border:2px solid white;box-shadow:0 0 0 2px #168bff,0 8px 22px #0008;z-index:2}
-#counter{position:absolute;z-index:4;bottom:4%;left:4vw;font:10px monospace;color:#aeb9c8;letter-spacing:1px}
-#hints{position:absolute;z-index:4;right:4vw;bottom:3.5%;display:flex;gap:20px;color:#c5ccd6;font-size:10px;letter-spacing:1px}
-#hints span{display:flex;align-items:center;gap:7px}.key{border:1px solid #b9c3d1;border-radius:50%;width:18px;height:18px;display:inline-grid;place-items:center;font-size:9px;font-style:normal}
-#library{display:none;position:absolute;z-index:8;inset:76px 0 0;background:#080c14f7;padding:24px 4vw;overflow:auto}
-#library.open{display:block}.libhead{display:flex;align-items:center;gap:16px;margin-bottom:18px}.libhead h2{font-size:24px;margin:0}.libhead input{margin-left:auto;width:min(320px,50vw);background:#121c2a;border:1px solid #ffffff35;padding:11px 13px;color:white}
-#libgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px}
-.libitem{border:1px solid #ffffff22;background:#111a28;padding:0;text-align:left;min-width:0;overflow:hidden}.libitem img{width:100%;aspect-ratio:1/1.15;object-fit:cover;display:block}.libitem span{display:block;padding:9px;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#closeLib{border:1px solid #ffffff44;background:#ffffff12;padding:8px 12px;font-size:11px}
-#toast{display:none;position:absolute;z-index:12;bottom:9%;left:50%;transform:translateX(-50%);background:#111b2a;border:1px solid #ffffff35;padding:10px 16px;font-size:12px}
-@media(max-width:700px){header{height:64px;padding:0 14px;gap:16px}.brand{font-size:15px}nav{gap:12px}nav button{font-size:9px}.user{display:none}#hero{top:16%;left:6%;width:85%}#title{font-size:37px;max-width:80%}#desc{font-size:12px;max-width:76%}#featuredArt{right:4%;top:21%;height:31%;max-width:42vw}#shelfWrap{bottom:15%;padding-left:13px}#shelf{gap:9px}.game{flex-basis:112px}#hints{right:13px;bottom:4%;gap:9px;font-size:8px}#counter{left:13px;bottom:4%}#library{inset:64px 0 0;padding:18px 14px}}
-@media(max-height:650px){#hero{top:14%}#featuredArt{height:38%}#shelfWrap{bottom:9%}#desc{margin-bottom:10px}}
-</style></head>
-<body><div id="app">
-<div id="backdrop"></div><div id="veil"></div>
-<header><div class="brand">RETRO<span>PORTS</span></div><nav id="categories"></nav><div class="user">● &nbsp; PLAYER</div></header>
-<section id="hero"><div id="eyebrow">SUA BIBLIOTECA DE JOGOS</div><h1 id="title">Carregando jogos...</h1><p id="desc">Preparando sua coleção.</p><button id="play">▶ &nbsp; JOGAR</button><button id="details" class="secondary">DETALHES</button></section>
-<img id="featuredArt" class="hidden" alt="">
-<section id="shelfWrap"><div id="shelfLabel">DESTAQUES</div><div id="shelf"></div></section>
-<div id="counter">— / —</div><div id="hints"><span><i class="key">←</i><i class="key">→</i> NAVEGAR</span><span><i class="key">↵</i> JOGAR</span><span><i class="key">L</i> BIBLIOTECA</span></div>
-<section id="library"><div class="libhead"><button id="closeLib">← VOLTAR</button><h2>Biblioteca</h2><input id="search" placeholder="Buscar jogo..."></div><div id="libgrid"></div></section><div id="toast"></div>
-</div>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--bg:#070a10;--panel:#0d1420;--line:#ffffff20;--muted:#a6b0c0;--blue:#48a5ff;--white:#f4f7fb}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif}body{overflow:hidden}button,input{font:inherit}button{cursor:pointer;color:inherit}
+#app{height:100dvh;min-height:560px;position:relative;overflow:hidden;background:#080c14}
+#wallpaper{position:absolute;inset:0;background:radial-gradient(ellipse at 72% 30%,#1d4a72 0,transparent 36%),linear-gradient(120deg,#0c1b2d,#080b12 65%);background-size:cover;background-position:center 30%;transform:scale(1.035);transition:background-image .45s ease,filter .45s}
+#wallpaper:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#070a10 0%,#070a10e8 24%,#070a1099 54%,#070a1040 100%),linear-gradient(0deg,#070a10 0%,#070a10f0 8%,transparent 48%),linear-gradient(180deg,#070a10d9 0%,transparent 24%,transparent 70%,#070a10 100%)}
+#topbar{height:82px;position:absolute;z-index:5;top:0;left:0;right:0;display:flex;align-items:center;padding:0 4.2vw;gap:42px;background:linear-gradient(#06090fd9,transparent)}
+.logo{font-size:19px;font-weight:900;letter-spacing:3px;white-space:nowrap}.logo b{color:var(--blue)}
+#nav{display:flex;align-items:center;gap:clamp(12px,1.7vw,26px);overflow:auto;scrollbar-width:none}#nav::-webkit-scrollbar{display:none}
+#nav button{background:none;border:0;padding:10px 1px;color:#b4bfce;font-size:10px;font-weight:800;letter-spacing:1.15px;text-transform:uppercase;white-space:nowrap;opacity:.78}
+#nav button.active{color:#fff;opacity:1;border-bottom:2px solid var(--blue)}
+.top-actions{margin-left:auto;display:flex;align-items:center;gap:13px}.icon-btn{height:38px;min-width:38px;padding:0 12px;border:1px solid #ffffff35;border-radius:4px;background:#ffffff0d;font-size:11px;font-weight:700}.icon-btn:hover{background:#ffffff20}
+#feature{position:absolute;z-index:2;left:7vw;top:20%;width:min(590px,55vw)}
+.kicker{display:flex;align-items:center;gap:10px;color:#9dcfff;font-size:10px;font-weight:800;letter-spacing:2.7px;text-transform:uppercase;margin-bottom:14px}.kicker:before{content:"";width:26px;height:2px;background:var(--blue)}
+#gameTitle{font-family:'Barlow Condensed',Impact,sans-serif;font-size:clamp(54px,7.2vw,100px);font-weight:900;line-height:.83;letter-spacing:-1.8px;text-transform:uppercase;margin:0 0 20px;max-width:720px;text-shadow:0 6px 30px #000b}
+#gameMeta{display:flex;gap:10px;align-items:center;color:#c7d2df;font-size:10px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;margin-bottom:13px}
+.pill{border:1px solid #ffffff45;background:#ffffff12;padding:5px 8px;border-radius:2px}
+#gameDesc{font-size:13px;line-height:1.65;color:#c3ccda;max-width:410px;margin:0 0 24px}
+.actions{display:flex;gap:10px}.action{border:1px solid #ffffff35;border-radius:3px;padding:13px 19px;font-size:10px;font-weight:900;letter-spacing:1px;background:#ffffff12}.action.primary{background:#f4f7fb;color:#09111c;border-color:#f4f7fb}.action:hover{transform:translateY(-1px);filter:brightness(1.08)}.action:disabled{opacity:.4;cursor:not-allowed;transform:none}
+#artStage{position:absolute;z-index:1;right:7vw;top:13%;height:52%;width:36%;display:flex;align-items:center;justify-content:center;pointer-events:none}
+#poster{max-height:100%;max-width:100%;object-fit:contain;filter:drop-shadow(0 30px 48px #000c);transform:rotate(2deg) scale(.98);transition:opacity .2s,transform .35s;opacity:0}
+#poster.ready{opacity:1;transform:rotate(0) scale(1)}
+#posterFallback{display:none;font-family:'Barlow Condensed',Impact,sans-serif;font-size:clamp(50px,7vw,100px);font-weight:900;line-height:.85;text-align:center;color:#ffffff22;text-transform:uppercase;max-width:90%;overflow-wrap:anywhere}
+#shelfArea{position:absolute;z-index:4;left:0;right:0;bottom:7.5%;padding-left:4.2vw}
+.shelf-head{display:flex;align-items:center;gap:14px;margin:0 0 12px}.shelf-head h2{margin:0;font-size:10px;letter-spacing:2.2px;text-transform:uppercase;color:#e4eaf2}.shelf-head span{font-size:10px;color:#8997aa}
+#shelf{display:flex;gap:12px;overflow-x:auto;padding:7px 5vw 14px 2px;scrollbar-width:none;scroll-behavior:smooth;scroll-snap-type:x mandatory}#shelf::-webkit-scrollbar{display:none}
+.tile{position:relative;flex:0 0 clamp(112px,10.2vw,154px);aspect-ratio: .76;border:1px solid #ffffff24;border-radius:3px;padding:0;background:#111a28;overflow:hidden;opacity:.67;transform:scale(.94);transition:transform .2s,opacity .2s,border .2s,box-shadow .2s;scroll-snap-align:center;text-align:left}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}.tile .tile-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:12px;text-align:center;background:radial-gradient(circle at 20% 20%,#284c72,#101726 70%);font-family:'Barlow Condensed',Impact,sans-serif;font-size:24px;font-weight:800;text-transform:uppercase;overflow-wrap:anywhere}
+.tile:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#03060de8)}
+.tile .tile-name{position:absolute;z-index:1;left:8px;right:8px;bottom:8px;font-size:9px;line-height:1.3;font-weight:800;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.tile.active{opacity:1;transform:translateY(-7px) scale(1);border:2px solid #fff;box-shadow:0 0 0 2px var(--blue),0 15px 35px #000b}
+#footer{position:absolute;z-index:4;left:4.2vw;right:4.2vw;bottom:2.1%;display:flex;align-items:center;justify-content:space-between;color:#8491a3;font-size:9px;letter-spacing:1.1px;text-transform:uppercase;pointer-events:none}
+#footer strong{color:#d7e0eb;font-weight:700}.keys{display:flex;gap:18px}.keys span{display:flex;align-items:center;gap:6px}.key{border:1px solid #a9b7c9;border-radius:3px;min-width:19px;height:18px;padding:0 4px;display:inline-grid;place-items:center;color:#e7edf5;font-size:9px}
+#library{display:none;position:absolute;z-index:10;inset:0;background:#070b12f7;backdrop-filter:blur(20px);padding:34px 4vw;overflow:auto}#library.open{display:block}
+.lib-top{display:flex;align-items:center;gap:18px;margin-bottom:25px}.lib-top h2{font-family:'Barlow Condensed',Impact,sans-serif;font-size:42px;text-transform:uppercase;margin:0}.lib-top input{margin-left:auto;width:min(360px,48vw);padding:12px 14px;background:#121c2b;border:1px solid #ffffff30;color:white;border-radius:3px;outline:none}.lib-top input:focus{border-color:var(--blue)}
+#libInfo{color:#9eabba;font-size:11px;margin:-14px 0 22px}
+#libGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:15px}
+.lib-card{background:#101827;border:1px solid #ffffff1c;border-radius:3px;overflow:hidden;text-align:left;padding:0;min-width:0}.lib-card img,.lib-art{display:block;width:100%;aspect-ratio:.76;object-fit:cover}.lib-art{display:grid;place-items:center;text-align:center;padding:12px;background:linear-gradient(145deg,#203c5a,#101725);font-family:'Barlow Condensed',Impact,sans-serif;font-size:23px;font-weight:800;text-transform:uppercase;overflow-wrap:anywhere}.lib-card span{display:block;padding:9px;font-size:10px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#closeLibrary{border:1px solid #ffffff35;background:#ffffff0c;padding:10px 13px;border-radius:3px;font-size:10px;font-weight:800}
+#notice{display:none;position:absolute;z-index:15;left:50%;bottom:16%;transform:translateX(-50%);padding:12px 18px;border:1px solid #ffffff30;background:#111b2a;border-radius:4px;font-size:12px}
+@media(max-width:760px){#topbar{height:65px;padding:0 15px;gap:17px}.logo{font-size:15px;letter-spacing:2px}#nav{gap:12px}#nav button{font-size:9px}.top-actions{gap:6px}.icon-btn{min-width:34px;height:34px;padding:0 8px;font-size:9px}#feature{top:15%;left:6%;width:88%}#gameTitle{font-size:clamp(48px,13vw,76px);max-width:88%;margin-bottom:13px}#gameMeta{font-size:9px}#gameDesc{font-size:11px;max-width:78%;margin-bottom:16px}#artStage{right:1%;top:22%;height:33%;width:42%;opacity:.78}#posterFallback{font-size:44px}#shelfArea{bottom:11%;padding-left:14px}.shelf-head{margin-bottom:7px}.tile{flex-basis:108px}#footer{left:14px;right:14px;bottom:3%;font-size:8px}.keys{gap:8px}#library{padding:18px 14px}.lib-top{gap:10px}.lib-top h2{font-size:32px}.lib-top input{width:43vw;padding:10px 8px}#libGrid{grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:10px}}
+@media(max-height:650px) and (min-width:761px){#feature{top:15%}#gameTitle{font-size:65px}#artStage{height:43%;top:10%}#shelfArea{bottom:6%}.tile{flex-basis:105px}}
+</style>
+</head>
+<body><main id="app">
+<div id="wallpaper"></div>
+<header id="topbar"><div class="logo">RETRO<b>PORTS</b></div><nav id="nav"></nav><div class="top-actions"><button class="icon-btn" id="searchOpen">⌕ &nbsp; BUSCAR</button><button class="icon-btn" id="libraryOpen">☷ &nbsp; JOGOS</button></div></header>
+<section id="feature"><div class="kicker" id="kicker">BIBLIOTECA DIGITAL</div><h1 id="gameTitle">CARREGANDO</h1><div id="gameMeta"><span class="pill">RETROPORTS ORIGINALS</span><span id="gameCategory">DESTAQUE</span></div><p id="gameDesc">Sua coleção de jogos em uma experiência de console.</p><div class="actions"><button class="action primary" id="playButton">▶ &nbsp; JOGAR AGORA</button><button class="action" id="infoButton">＋ &nbsp; SOBRE O JOGO</button></div></section>
+<div id="artStage"><img id="poster" alt="Capa do jogo selecionado"><div id="posterFallback"></div></div>
+<section id="shelfArea"><div class="shelf-head"><h2 id="shelfTitle">Escolhas para jogar</h2><span id="shelfCount"></span></div><div id="shelf"></div></section>
+<footer id="footer"><div><strong id="position">01 / 01</strong> &nbsp; SELECIONADO</div><div class="keys"><span><i class="key">←</i><i class="key">→</i> NAVEGAR</span><span><i class="key">ENTER</i> JOGAR</span><span><i class="key">L</i> BIBLIOTECA</span></div></footer>
+<section id="library"><div class="lib-top"><button id="closeLibrary">← &nbsp; VOLTAR</button><h2>Todos os jogos</h2><input id="libSearch" placeholder="Buscar por nome..."></div><p id="libInfo"></p><div id="libGrid"></div></section><div id="notice"></div>
+</main>
 <script>
-const $=s=>document.querySelector(s);
-const inPreview=location.pathname.includes('/preview/');
-const base=inPreview?'../data/':'data/';
-let catalog={games:[],categories:[]},art={},games=[],shown=[],selected=0,activeCategory='all',libraryOpen=false;
-const categoryLabels={all:'Início',shooters:'Tiro',action:'Ação',adventure:'Aventura',rpg:'RPG',strategy:'Estratégia',racing:'Corrida',arcade:'Arcade',horror:'Terror',sandbox:'Simulação',indie:'Indies',tools:'Ferramentas',libraries:'Portais'};let cats=[];
-function cover(g){const id=art[g.id];return id===undefined?null:'https://cdn.jsdelivr.net/gh/gn-math/covers@main/'+id+'.png'}
-function toast(s){const t=$('#toast');t.textContent=s;t.style.display='block';clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.style.display='none',2400)}
-function launch(g){const p=(g.ports||[]).find(x=>x.play);if(p)window.open(p.play,'_blank','noopener');else toast('Este jogo ainda não possui link para jogar.')}
-function chooseCategory(id){activeCategory=id;selected=0;shown=games.filter(g=>(id==='all'||g.category===id)&&cover(g));render(true);document.querySelectorAll('#categories button').forEach(b=>b.classList.toggle('active',b.dataset.id===id))}
-function buildShelf(){const shelf=$('#shelf');shelf.replaceChildren(...shown.map((item,i)=>{const b=document.createElement('button');b.className='game';b.title=item.title;b.dataset.index=String(i);const im=document.createElement('img');im.loading=i<9?'eager':'lazy';im.src=cover(item);im.alt=item.title;im.onerror=()=>{im.remove();b.classList.add('art-unavailable');const fallback=document.createElement('span');fallback.className='name';fallback.textContent=item.title;b.prepend(fallback);};const n=document.createElement('span');n.className='name';n.textContent=item.title;b.append(im,n);b.onclick=()=>{selected=Number(b.dataset.index);render(false)};b.ondblclick=()=>launch(item);return b}));}
-function render(rebuild=false){if(!shown.length)return;selected=(selected+shown.length)%shown.length;const g=shown[selected],u=cover(g),cat=catalog.categories.find(c=>c.id===g.category);$('#eyebrow').textContent=cat?cat.name:'RETROPORTS';$('#title').textContent=g.title;$('#desc').textContent=g.playable?'Disponível para jogar. Selecione e comece sua partida.':'Na biblioteca RetroPorts.';$('#backdrop').style.backgroundImage='linear-gradient(90deg,#080b12d9,transparent),linear-gradient(0deg,#080b12 0%,transparent 65%),url("'+u+'")';const heroImg=$('#featuredArt');heroImg.classList.remove('visible');heroImg.onload=()=>heroImg.classList.add('visible');heroImg.onerror=()=>heroImg.classList.remove('visible');heroImg.src=u;$('#play').disabled=!g.playable;$('#play').onclick=()=>launch(g);$('#details').onclick=()=>toast(g.title+' · '+(g.playable?'Pronto para jogar':'No catálogo'));$('#counter').textContent=String(selected+1).padStart(2,'0')+' / '+String(shown.length).padStart(2,'0');$('#shelfLabel').textContent=activeCategory==='all'?'DESTAQUES':(cat?cat.name:'JOGOS');if(rebuild||$('#shelf').children.length!==shown.length)buildShelf();Array.from($('#shelf').children).forEach((el,i)=>{el.classList.toggle('selected',i===selected);el.setAttribute('aria-current',i===selected?'true':'false')});const shelf=$('#shelf'),current=shelf.children[selected];if(current){const a=current.getBoundingClientRect(),b=shelf.getBoundingClientRect();if(a.left<b.left+8)shelf.scrollTo({left:shelf.scrollLeft+(a.left-b.left)-24,behavior:'auto'});else if(a.right>b.right-8)shelf.scrollTo({left:shelf.scrollLeft+(a.right-b.right)+24,behavior:'auto'})}}
-function move(n){if(libraryOpen||!shown.length)return;selected=(selected+n+shown.length)%shown.length;render()}
-function openLibrary(){libraryOpen=true;$('#library').classList.add('open');fillLibrary(games);$('#search').focus()}
-function fillLibrary(list){const grid=$('#libgrid');grid.replaceChildren(...list.map(g=>{const b=document.createElement('button');b.className='libitem';const u=cover(g);if(u){const im=document.createElement('img');im.loading='lazy';im.src=u;im.alt=g.title;im.onerror=()=>{im.remove();b.classList.add('no-cover')};b.append(im)}else b.classList.add('no-cover');const name=document.createElement('span');name.textContent=g.title;b.append(name);b.onclick=()=>{if(!u){toast('Arte ainda não cadastrada para este jogo.');return}libraryOpen=false;$('#library').classList.remove('open');if(activeCategory!=='all'&&activeCategory!==g.category)chooseCategory(g.category);let i=shown.findIndex(x=>x.id===g.id);selected=Math.max(0,i);render()};return b}))}
-function buildCategories(){cats=[['all',categoryLabels.all],...(catalog.categories||[]).map(c=>[c.id,categoryLabels[c.id]||c.name])];$('#categories').replaceChildren(...cats.map(([id,label],i)=>{const b=document.createElement('button');b.textContent=label;b.dataset.id=id;if(i===0)b.className='active';b.onclick=()=>chooseCategory(id);return b}))}
-$('#closeLib').onclick=()=>{libraryOpen=false;$('#library').classList.remove('open')};
-$('#search').oninput=e=>fillLibrary(games.filter(g=>g.title.toLowerCase().includes(e.target.value.toLowerCase())));
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&libraryOpen){libraryOpen=false;$('#library').classList.remove('open');return}if(!libraryOpen&&e.key==='ArrowRight'){e.preventDefault();move(1)}if(!libraryOpen&&e.key==='ArrowLeft'){e.preventDefault();move(-1)}if(e.key==='Enter'&&!libraryOpen&&shown.length)launch(shown[selected]);if(e.key.toLowerCase()==='l'&&!libraryOpen)openLibrary()});
-async function init(){try{const [c,a]=await Promise.all([fetch(base+'browser-ports.json'),fetch(base+'game-art.json')]);if(!c.ok||!a.ok)throw Error('Não foi possível carregar os dados');catalog=await c.json();art=await a.json();games=catalog.games||[];buildCategories();shown=games.filter(g=>cover(g)).sort((a,b)=>Number(b.featured)-Number(a.featured)||Number(b.playable)-Number(a.playable)||a.title.localeCompare(b.title));if(!shown.length)throw Error('Nenhuma capa disponível');render(true)}catch(e){$('#title').textContent='Sua coleção começa aqui';$('#eyebrow').textContent='RETROPORTS';$('#desc').textContent='Não consegui carregar o catálogo agora. Atualize a página para tentar novamente.';$('#backdrop').style.backgroundImage='radial-gradient(ellipse at 75% 30%,#245a8a 0%,transparent 42%),radial-gradient(ellipse at 20% 80%,#59336e 0%,transparent 42%),linear-gradient(125deg,#101d34,#090d18)';$('#shelfLabel').textContent='BIBLIOTECA DE JOGOS';$('#play').disabled=true;console.error(e)}}
+const $=s=>document.querySelector(s), preview=location.pathname.includes('/preview/'), base=preview?'../data/':'data/';
+let catalog={games:[],categories:[]},art={},allGames=[],visible=[],active='all',cursor=0,library=false;
+const labels={all:'Início',shooters:'Tiro',action:'Ação',adventure:'Aventura',rpg:'RPG',strategy:'Estratégia',racing:'Corrida',arcade:'Arcade',horror:'Terror',sandbox:'Sandbox',indie:'Indies',tools:'Ferramentas',libraries:'Portais'};
+const artUrl=g=>art[g.id]===undefined?null:'https://cdn.jsdelivr.net/gh/gn-math/covers@main/'+art[g.id]+'.png';
+function notify(s){let n=$('#notice');n.textContent=s;n.style.display='block';clearTimeout(notify.t);notify.t=setTimeout(()=>n.style.display='none',2300)}
+function play(g){let p=(g.ports||[]).find(x=>x.play);if(p)window.open(p.play,'_blank','noopener');else notify('Este item ainda não tem um link direto para jogar.')}
+function setCategory(id){active=id;cursor=0;visible=allGames.filter(g=>(id==='all'||g.category===id)&&artUrl(g));visible.sort((a,b)=>Number(!!b.featured)-Number(!!a.featured)||Number(!!b.playable)-Number(!!a.playable)||a.title.localeCompare(b.title));draw(true);document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('active',b.dataset.id===id))}
+function buildNav(){let items=[['all','Início'],...catalog.categories.map(c=>[c.id,labels[c.id]||c.name])];$('#nav').replaceChildren(...items.map(([id,name])=>{let b=document.createElement('button');b.textContent=name;b.dataset.id=id;b.className=id==='all'?'active':'';b.onclick=()=>setCategory(id);return b}))}
+function makeTile(g,i){let b=document.createElement('button');b.className='tile';b.title=g.title;let u=artUrl(g);if(u){let im=document.createElement('img');im.src=u;im.loading=i<10?'eager':'lazy';im.alt=g.title;im.onerror=()=>{im.remove();let f=document.createElement('div');f.className='tile-fallback';f.textContent=g.title;b.prepend(f)};b.append(im)}else{let f=document.createElement('div');f.className='tile-fallback';f.textContent=g.title;b.append(f)}let n=document.createElement('span');n.className='tile-name';n.textContent=g.title;b.append(n);b.onclick=()=>{cursor=i;draw()};b.ondblclick=()=>play(g);return b}
+function draw(rebuild=false){if(!visible.length)return;cursor=(cursor+visible.length)%visible.length;let g=visible[cursor],u=artUrl(g),category=catalog.categories.find(c=>c.id===g.category);$('#kicker').textContent=category?category.name.toUpperCase():'SELEÇÃO RETROPORTS';$('#gameTitle').textContent=g.title;$('#gameCategory').textContent=g.playable?'DISPONÍVEL PARA JOGAR':'NO CATÁLOGO';$('#gameDesc').textContent=category?.blurb||'Uma experiência da coleção RetroPorts. Selecione jogar para abrir o port original.';$('#playButton').disabled=!g.playable;$('#playButton').onclick=()=>play(g);$('#infoButton').onclick=()=>notify(g.title+' · '+(g.playable?'Link de jogo disponível':'Sem link direto para jogar'));$('#position').textContent=String(cursor+1).padStart(2,'0')+' / '+String(visible.length).padStart(2,'0');$('#shelfTitle').textContent=active==='all'?'Destaques para jogar':(category?.name||'Jogos');$('#shelfCount').textContent=visible.length+' TÍTULOS';
+let poster=$('#poster'),fallback=$('#posterFallback');poster.classList.remove('ready');fallback.style.display='none';poster.onload=()=>poster.classList.add('ready');poster.onerror=()=>{poster.classList.remove('ready');fallback.textContent=g.title;fallback.style.display='block'};poster.src=u||'';$('#wallpaper').style.backgroundImage=u?'linear-gradient(90deg,#070a10 0%,#070a10e8 26%,#070a1088 60%,#070a1040 100%),linear-gradient(0deg,#070a10,transparent 70%),url("'+u+'")':'radial-gradient(ellipse at 70% 30%,#244e75,transparent 45%),linear-gradient(120deg,#111d30,#080b12)';
+if(rebuild||$('#shelf').children.length!==visible.length)$('#shelf').replaceChildren(...visible.map(makeTile));[...$('#shelf').children].forEach((el,i)=>el.classList.toggle('active',i===cursor));let node=$('#shelf').children[cursor];if(node){let r=node.getBoundingClientRect(),s=$('#shelf').getBoundingClientRect();if(r.left<s.left+5||r.right>s.right-5)node.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth')}}
+function step(d){if(!library&&visible.length){cursor=(cursor+d+visible.length)%visible.length;draw()}}
+function openLibrary(){library=true;$('#library').classList.add('open');renderLibrary(allGames);$('#libSearch').focus()}
+function renderLibrary(list){$('#libInfo').textContent=list.length+' jogos no catálogo · '+list.filter(g=>g.playable).length+' com link para jogar';$('#libGrid').replaceChildren(...list.map(g=>{let b=document.createElement('button');b.className='lib-card';let u=artUrl(g);if(u){let im=document.createElement('img');im.src=u;im.loading='lazy';im.alt=g.title;im.onerror=()=>{im.replaceWith(makeFallback(g))};b.append(im)}else b.append(makeFallback(g));let name=document.createElement('span');name.textContent=g.title;b.append(name);b.onclick=()=>{if(!u){notify('Capa ainda não cadastrada. O jogo permanece no catálogo.');return}library=false;$('#library').classList.remove('open');if(active!=='all'&&g.category!==active)setCategory(g.category);let i=visible.findIndex(x=>x.id===g.id);cursor=Math.max(0,i);draw()};return b}))}
+function makeFallback(g){let d=document.createElement('div');d.className='lib-art';d.textContent=g.title;return d}
+function closeLibrary(){library=false;$('#library').classList.remove('open')}
+$('#libraryOpen').onclick=openLibrary;$('#closeLibrary').onclick=closeLibrary;$('#searchOpen').onclick=openLibrary;$('#libSearch').oninput=e=>{let q=e.target.value.trim().toLocaleLowerCase('pt-BR');renderLibrary(allGames.filter(g=>g.title.toLocaleLowerCase('pt-BR').includes(q)))};
+document.addEventListener('keydown',e=>{if(library){if(e.key==='Escape')closeLibrary();return}if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}if(e.key==='Enter'&&visible.length)play(visible[cursor]);if(e.key.toLowerCase()==='l')openLibrary()});
+async function init(){try{let [c,a]=await Promise.all([fetch(base+'browser-ports.json'),fetch(base+'game-art.json')]);if(!c.ok||!a.ok)throw Error('Falha ao carregar catálogo');catalog=await c.json();art=await a.json();allGames=catalog.games||[];buildNav();setCategory('all')}catch(err){$('#gameTitle').textContent='NÃO FOI POSSÍVEL CARREGAR';$('#gameDesc').textContent='Verifique a conexão e atualize a página.';$('#playButton').disabled=true;console.error(err)}}
 init();
 </script></body></html>
