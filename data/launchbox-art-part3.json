@@ -1,0 +1,380 @@
+{
+  "half-life": {
+    "url": "https://images.launchbox-app.com/37a79859-0f8f-4ec1-99d3-b545ac42b7bc.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Half-Life"
+  },
+  "half-life-2": {
+    "url": "https://images.launchbox-app.com/55b16b69-ce21-4267-aca4-cb3f1cdc2e70.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Half-Life 2"
+  },
+  "half-life-opposing-force": {
+    "url": "https://images.launchbox-app.com/7042a802-c595-443f-8561-560f3ebc0d02.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Half-Life: Opposing Force"
+  },
+  "halo-combat-evolved": {
+    "url": "https://images.launchbox-app.com/3c4cc1f6-051a-43f5-b904-b60eed55b074.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Halo: Combat Evolved"
+  },
+  "happy-room": {
+    "url": "https://images.launchbox-app.com/f20d95a0-8204-4515-8f48-5423931db6a3.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Happy Room"
+  },
+  "harry-potter-and-the-chamber-of-secrets": {
+    "url": "https://images.launchbox-app.com/f3d8f714-e04f-4b13-a32b-057e878ced33.jpg",
+    "source": "LaunchBox",
+    "platform": "Sony Playstation 2",
+    "matchedTitle": "Harry Potter and the Chamber of Secrets"
+  },
+  "heart-of-darkness": {
+    "url": "https://images.launchbox-app.com/c3b19441-cc93-4992-b3e6-0f0667c639d3.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Heart of Darkness"
+  },
+  "hedgewars": {
+    "url": "https://images.launchbox-app.com/df4ab7a1-5c9c-4281-9ca3-cff780c7d637.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Hedgewars"
+  },
+  "helltaker": {
+    "url": "https://images.launchbox-app.com/7c6f95ce-4f69-4afd-b598-82920ff75bc0.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Helltaker"
+  },
+  "heretic-hexen": {
+    "url": "https://images.launchbox-app.com/r2_fd9f03a0-a683-4e68-a1e8-46fe5131d48c.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Heretic + Hexen"
+  },
+  "heroes-of-might-and-magic-ii": {
+    "url": "https://images.launchbox-app.com/c1206b1b-8cf6-453e-9532-ad388889623e.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Heroes of Might and Magic II"
+  },
+  "hexen-ii": {
+    "url": "https://images.launchbox-app.com/r2_08bc8e75-60b8-482e-8b33-ceb41249f05c.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Hexen II"
+  },
+  "hollow-knight": {
+    "url": "https://images.launchbox-app.com/9efa2666-ba5a-42f0-93a6-15deb55fef37.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Hollow Knight"
+  },
+  "hollow-knight-silksong": {
+    "url": "https://images.launchbox-app.com/83fed2a7-78ab-4302-acf4-a6fe71a211a1.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Hollow Knight: Silksong"
+  },
+  "homeworld": {
+    "url": "https://images.launchbox-app.com/65cf5fa5-ff65-4526-aa54-a7a86b7d5bec.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Homeworld"
+  },
+  "hotline-miami": {
+    "url": "https://images.launchbox-app.com/e5896ad4-7b36-43d1-861f-b68d437fbff7.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Hotline Miami"
+  },
+  "how-to-fish": {
+    "url": "https://images.launchbox-app.com/1498051a-2476-4e99-b837-98378d2b5ef0.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "How to Fish"
+  },
+  "hurrican": {
+    "url": "https://images.launchbox-app.com/ed96046a-0365-4ec8-8079-e6084ed1ff3d.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Hurrican"
+  },
+  "i-wanna-be-the-guy": {
+    "url": "https://images.launchbox-app.com/97725048-1c23-4e1b-9265-2034d6bbfb45.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "I Wanna Be the Guy"
+  },
+  "in-stars-and-time": {
+    "url": "https://images.launchbox-app.com/17da3347-422d-4cc7-ad6b-627e6fb76c46.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "In Stars and Time"
+  },
+  "inscryption": {
+    "url": "https://images.launchbox-app.com/62ce7a3d-0311-405b-a1b1-8df191a343d7.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Inscryption"
+  },
+  "ioquake3": {
+    "url": "https://images.launchbox-app.com/0689979f-061e-40e7-8c6b-a9670b2111fa.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "ioquake3"
+  },
+  "iron-lung": {
+    "url": "https://images.launchbox-app.com/99fff61f-5728-4630-8443-577e8b585686.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Iron Lung"
+  },
+  "jagged-alliance-2": {
+    "url": "https://images.launchbox-app.com/15590fd6-9824-4cd3-95fc-b1ee04e1b230.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Jagged Alliance 2"
+  },
+  "jazz-jackrabbit-2": {
+    "url": "https://images.launchbox-app.com/2248a2eb-b772-4fc9-a8d4-c543ed0b37c6.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Jazz Jackrabbit 2"
+  },
+  "jelly-drift": {
+    "url": "https://images.launchbox-app.com/34176ca8-b5a5-4e91-8620-8894b7d66665.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Jelly Drift"
+  },
+  "just-shapes-beats": {
+    "url": "https://images.launchbox-app.com/r2_ee42dae4-aea7-489a-8a25-68b4fba169a7.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Just Shapes & Beats"
+  },
+  "karlson": {
+    "url": "https://images.launchbox-app.com/3ee58ac2-cd4e-4235-9175-645decb58438.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "KARLSON"
+  },
+  "keep-talking-and-nobody-explodes": {
+    "url": "https://images.launchbox-app.com/addf9ca5-572b-4e91-9b7b-14457fc29844.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Keep Talking and Nobody Explodes"
+  },
+  "kerbal-space-program": {
+    "url": "https://images.launchbox-app.com/20c3c027-c1c1-4e5e-baa6-286f4fba14f9.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Kerbal Space Program"
+  },
+  "kindergarten": {
+    "url": "https://images.launchbox-app.com/a25add76-2513-4060-810e-3b20042cb636.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Kindergarten"
+  },
+  "kindergarten-2": {
+    "url": "https://images.launchbox-app.com/2db263dc-866d-496c-a653-9d2629fcc26e.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Kindergarten 2"
+  },
+  "kingdom-hearts-chain-of-memories": {
+    "url": "https://images.launchbox-app.com/2461ecef-9ddd-498d-ae89-ec20dadbeff8.jpg",
+    "source": "LaunchBox",
+    "platform": "Nintendo Game Boy Advance",
+    "matchedTitle": "Kingdom Hearts: Chain of Memories"
+  },
+  "kinitopet": {
+    "url": "https://images.launchbox-app.com/7452b577-ce2d-4fef-b9b0-f5eb697d521e.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "KinitoPET"
+  },
+  "legend-of-legaia": {
+    "url": "https://images.launchbox-app.com/b0d01bbc-102f-4609-9dfd-927de2d28b78.jpg",
+    "source": "LaunchBox",
+    "platform": "Sony Playstation",
+    "matchedTitle": "Legend of Legaia"
+  },
+  "lego-island": {
+    "url": "https://images.launchbox-app.com/fc5656b9-0d85-4c13-9e44-45524c540621.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "LEGO Island"
+  },
+  "lego-racers": {
+    "url": "https://images.launchbox-app.com/b650635a-947c-480f-8fc2-e0759967496b.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "LEGO Racers"
+  },
+  "legoland": {
+    "url": "https://images.launchbox-app.com/d12a80cd-35c5-4837-b4e6-229c02510dff.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "LEGOLAND"
+  },
+  "lethal-company": {
+    "url": "https://images.launchbox-app.com/ac995535-ec0c-4be7-b935-6265a4ee933c.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Lethal Company"
+  },
+  "limbo": {
+    "url": "https://images.launchbox-app.com/ab66d49f-3452-4276-b166-f3035a2ac173.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Limbo"
+  },
+  "little-big-adventure-2": {
+    "url": "https://images.launchbox-app.com/3cc83b5d-94da-41b7-822b-da0c75f19fe9.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Twinsen's Odyssey"
+  },
+  "look-outside": {
+    "url": "https://images.launchbox-app.com/3f526d38-74f5-40ec-881f-73a800838cea.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Look Outside"
+  },
+  "luanti": {
+    "url": "https://images.launchbox-app.com/92764e7d-7848-42e9-a49b-54cdf499a7b0.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Luanti"
+  },
+  "mario-kart-wii": {
+    "url": "https://images.launchbox-app.com/48d25208-91e4-4e2d-89d7-6c3359313528.jpg",
+    "source": "LaunchBox",
+    "platform": "Nintendo Wii",
+    "matchedTitle": "Mario Kart Wii"
+  },
+  "master-of-orion": {
+    "url": "https://images.launchbox-app.com/183bbb16-8484-4876-bdc6-3e62ea26b183.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Master of Orion: Conquer the Stars"
+  },
+  "meteor-60-seconds": {
+    "url": "https://images.launchbox-app.com/e765ea1d-29b4-43a7-a3a3-7bb18b8c4cef.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Meteor 60 Seconds!"
+  },
+  "milk-inside-a-bag-of-milk-inside-a-bag-of-milk": {
+    "url": "https://images.launchbox-app.com/r2_db1f512b-81d2-488b-be2d-0aeb54c3f033.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Milk Inside a Bag of Milk Inside a Bag of Milk"
+  },
+  "milk-outside-a-bag-of-milk-outside-a-bag-of-milk": {
+    "url": "https://images.launchbox-app.com/23f5b6d5-1464-4f86-8b4f-9cc18591b973.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Milk Outside a Bag of Milk Outside a Bag of Milk"
+  },
+  "mindustry": {
+    "url": "https://images.launchbox-app.com/b843e555-7640-4306-a823-14c96a8e88b9.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Mindustry"
+  },
+  "minecraft-story-mode": {
+    "url": "https://images.launchbox-app.com/7c56b521-38af-4f57-80e8-258a23939086.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Minecraft: Story Mode"
+  },
+  "miside": {
+    "url": "https://images.launchbox-app.com/r2_42910337-cbc3-4330-863e-665367602135.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "MiSide"
+  },
+  "moon": {
+    "url": "https://images.launchbox-app.com/3f436dae-be3f-4b96-a005-2fdf9ffbd836.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Tsukihime Colorful Moon Fandisc"
+  },
+  "muck": {
+    "url": "https://images.launchbox-app.com/73a718df-a1e8-402f-8dbf-0f63839b10ac.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Muck"
+  },
+  "mvp-baseball-2005": {
+    "url": "https://images.launchbox-app.com/dad19082-b61b-4c48-bd79-33b6f415b8e5.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "MVP Baseball 2005"
+  },
+  "nblood": {
+    "url": "https://images.launchbox-app.com/r2_8e8ea788-6db1-48fe-a5f7-da87a146c476.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "NBlood"
+  },
+  "needy-streamer-overload": {
+    "url": "https://images.launchbox-app.com/bdf9fadf-0c6e-474d-910e-37c5bd9bfea6.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Needy Streamer Overload"
+  },
+  "neverball": {
+    "url": "https://images.launchbox-app.com/21dd38dc-9430-42ca-a2e4-b5ad7203b813.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Neverball"
+  },
+  "night-in-the-woods": {
+    "url": "https://images.launchbox-app.com/7d38f66b-ab69-45bf-bda2-c4e4d2ee435c.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Night in the Woods"
+  },
+  "night-of-the-consumers": {
+    "url": "https://images.launchbox-app.com/86c85e96-185b-4894-9d96-b87bf10257ba.png",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Night of the Consumers"
+  },
+  "no-one-lives-forever": {
+    "url": "https://images.launchbox-app.com/66cec81b-784b-48cf-9c67-73fe800cd83d.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "The Operative: No One Lives Forever"
+  },
+  "nodebuster": {
+    "url": "https://images.launchbox-app.com/dbc504cb-0be7-455e-9350-adfac637f571.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Nodebuster"
+  },
+  "nothing": {
+    "url": "https://images.launchbox-app.com/40d105fb-efcf-4f5c-8c2a-84aebe5d3a51.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Nothing"
+  },
+  "nubby-s-number-factory": {
+    "url": "https://images.launchbox-app.com/4a495b63-bd24-4f36-8a92-b26fd47ae6a2.jpg",
+    "source": "LaunchBox",
+    "platform": "Windows",
+    "matchedTitle": "Nubby's Number Factory"
+  }
+}
