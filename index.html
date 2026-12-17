@@ -77,13 +77,16 @@ const groups=[
  {id:'ps1',name:'PlayStation',sub:'PS1',ids:['crash-bash-online','crash-team-racing','gran-turismo-2','grand-theft-auto-2','pepsiman','tomb-raider','wipeout','legend-of-legaia','silent-hill-origins']},
  {id:'ps2',name:'PlayStation 2',sub:'PS2',ids:['god-of-war-ii-gran-turismo-4','dragon-ball-z-budokai-tenkaichi-3','grand-theft-auto-iii','grand-theft-auto-vice-city','ratchet-clank','fifa-street-2','need-for-speed-most-wanted','need-for-speed-underground-2','pro-evolution-soccer-6','tekken-5-dark-resurrection','harry-potter-and-the-chamber-of-secrets']},
  {id:'psp',name:'PlayStation Portable',sub:'PSP',ids:['god-of-war-chains-of-olympus-ghost-of-sparta','grand-theft-auto-chinatown-wars','hot-shots-tennis','silent-hill-origins']},
+ {id:'ps3',name:'PlayStation 3',sub:'PS3',ids:['skate-3','gta-v']},
+ {id:'ds',name:'Nintendo DS',sub:'NDS',ids:['grand-theft-auto-chinatown-wars']},
  {id:'n64',name:'Nintendo 64',sub:'N64',ids:['diddy-kong-racing','goldeneye-007','perfect-dark','super-mario-64','super-smash-bros']},
  {id:'gamecube',name:'GameCube',sub:'GAMECUBE',ids:['animal-crossing','pikmin','star-fox-adventures','super-mario-sunshine','the-legend-of-zelda-twilight-princess']},
  {id:'wii',name:'Nintendo Wii',sub:'WII',ids:['mario-kart-wii','new-super-mario-bros-wii','super-mario-galaxy','the-legend-of-zelda-twilight-princess']},
- {id:'gba',name:'Game Boy Advance',sub:'GBA',ids:['pokemon-emerald','golden-sun','kingdom-hearts-chain-of-memories','apotris']},
+ {id:'gba',name:'Game Boy Advance',sub:'GBA',ids:['poke-mon-emerald','golden-sun','kingdom-hearts-chain-of-memories','apotris']},
  {id:'snes',name:'Super Nintendo',sub:'SNES',ids:['the-legend-of-zelda-a-link-to-the-past','super-mario-kart','nhl-94']},
  {id:'nes',name:'Nintendo Entertainment System',sub:'NES',ids:['zelda-ii-the-adventure-of-link','battle-city','bubble-bobble']},
- {id:'sega',name:'Mega Drive / Sega',sub:'SEGA',ids:['sonic-the-hedgehog','sonic-the-hedgehog-2','road-rash','sonic-the-fighters']},
+ {id:'sega',name:'Mega Drive',sub:'MEGA DRIVE',ids:['sonic-the-hedgehog','sonic-the-hedgehog-2','road-rash']},
+ {id:'segacd',name:'Sega CD',sub:'SEGA CD',ids:['sonic-cd']},
  {id:'arcade',name:'Arcade',sub:'ARCADE',ids:['daytona-usa','pacman','xgalaga','bubble-bobble','sonic-the-fighters','battle-city']}
 ];
 function groupFor(g){for(const p of groups)if(p.ids.includes(g.id))return p.id;return 'pc'}
