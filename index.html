@@ -46,6 +46,56 @@ footer{text-align:center;color:#8392a9;font-size:10px;padding:30px 10px;border-t
 @media(max-width:900px){.topbar{gap:13px;padding:0 18px}.brand{font-size:19px}.top-actions{gap:6px}.round{width:40px;height:40px}.clock{font-size:18px}.hero{min-height:270px}.game-card{flex-basis:230px;height:300px}}
 @media(max-width:620px){header{height:64px}.topbar{padding:0 12px;gap:9px}.brand{font-size:16px;gap:7px}.brand-mark{width:35px;height:35px;font-size:18px}.tab{padding:9px 12px;font-size:11px}.tabs{gap:5px}.top-actions .hide-mobile,.clock,.battery{display:none}.round{width:35px;height:35px;font-size:15px}main{padding:12px 13px 38px}.category-strip{gap:11px}.category{flex-basis:67px}.category-icon{width:57px;height:57px;font-size:23px}.category-name{font-size:10px}.hero{min-height:245px;border-radius:19px;padding:20px;margin:2px 0 20px}.hero-desc{font-size:12px}.hero-meta{margin-bottom:13px}.primary,.secondary{padding:10px 15px;font-size:11px}.section-title{font-size:15px}.game-card{flex-basis:190px;height:265px;border-radius:17px}.shelf{gap:12px}.card-title{font-size:14px}.catalog-tools{flex-wrap:wrap}.search{width:100%;flex-basis:100%}#catalogGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.catalog-name{font-size:11px;padding:9px}.catalog-state{padding:0 9px 9px}}
 @media(hover:none){.game-card:hover img{transform:none}}
+
+/* RETROBOX CINEMATIC 3D IDENTITY */
+:root{--bg:#050914;--panel:#0c1526;--panel2:#14233a;--blue:#278cff;--cyan:#63e2ff;--glow:#279dff66}
+body{background:radial-gradient(ellipse at 52% -20%,#173b63 0,transparent 48%),#050914}
+#backdrop{background:radial-gradient(ellipse at 75% 20%,#163d68 0,transparent 46%),linear-gradient(130deg,#0a1425,#050914 70%)}
+#backdrop:after{background:linear-gradient(90deg,#050914ed 0%,#050914a8 60%,#05091475 100%),linear-gradient(0deg,#050914 0%,transparent 75%);backdrop-filter:blur(22px)}
+header{background:#060d1bdc;border-bottom:1px solid #65baff20;box-shadow:0 8px 35px #0004}
+.brand-mark{background:linear-gradient(145deg,#8beaff,#2388ff);color:#061329;box-shadow:0 0 26px #36aaff70}
+.tab.active{background:linear-gradient(120deg,#eaf8ff,#a9dfff);box-shadow:0 5px 24px #4dafff38}
+main{padding-top:24px}
+.category-strip{display:none}
+.showroom-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:5px 0 16px}
+.showroom-kicker{font-size:10px;letter-spacing:2.8px;text-transform:uppercase;color:#61cfff;font-weight:800;margin-bottom:7px}
+.showroom-title{font-size:clamp(23px,2.6vw,34px);letter-spacing:-1.3px;font-weight:800;margin:0}
+.showroom-sub{font-size:12px;color:#9bacc5;margin-top:6px}
+.showroom-counter{font-size:10px;color:#8da4c2;letter-spacing:1px;white-space:nowrap}
+.console-stage{display:flex;gap:15px;overflow-x:auto;padding:12px 6px 27px;scrollbar-width:none;perspective:1100px;overscroll-behavior-x:contain}
+.console-stage::-webkit-scrollbar{display:none}
+.console-tile{--accent:#379cff;--accent2:#a3eaff;flex:0 0 clamp(205px,18vw,255px);height:206px;position:relative;isolation:isolate;overflow:hidden;border:1px solid #8ccfff26;border-radius:20px;background:linear-gradient(145deg,#15253cdd,#091221f5 75%);cursor:pointer;text-align:left;padding:0;box-shadow:0 16px 34px #0007;transform:translateZ(0);transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s}
+.console-tile:before{content:"";position:absolute;inset:-40% -25% auto 20%;height:180px;background:radial-gradient(ellipse,var(--accent) 0,transparent 68%);opacity:.18;filter:blur(18px);z-index:-1}
+.console-tile:hover,.console-tile.active{transform:translateY(-7px) rotateX(2deg) scale(1.025);border-color:var(--accent2);box-shadow:0 0 0 1px var(--accent) inset,0 20px 42px #0009,0 0 32px color-mix(in srgb,var(--accent) 28%,transparent)}
+.console-tile.active:after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:2px;background:linear-gradient(90deg,transparent,var(--accent2),transparent);box-shadow:0 0 18px var(--accent)}
+.console-art{position:absolute;inset:0 0 38px;display:grid;place-items:center;perspective:700px}
+.console-art svg{width:88%;height:100%;overflow:visible;filter:drop-shadow(0 16px 13px #000b);transform:rotateY(-13deg) rotateX(5deg);transition:transform .45s}
+.console-tile:hover .console-art svg,.console-tile.active .console-art svg{transform:rotateY(-5deg) rotateX(0deg) translateY(-4px) scale(1.06)}
+.console-name{position:absolute;left:16px;bottom:27px;font-size:13px;font-weight:800;letter-spacing:.3px}
+.console-sub{position:absolute;left:16px;bottom:11px;font-size:9px;color:#9eb2cc;letter-spacing:1.5px;text-transform:uppercase}
+.console-count{position:absolute;right:14px;bottom:17px;border:1px solid #ffffff20;background:#ffffff10;border-radius:20px;padding:4px 8px;font-size:9px;color:#d9eaff}
+.console-tile[data-console="all"]{--accent:#4b9fff;--accent2:#b7e7ff}
+.console-tile[data-console="ps1"],.console-tile[data-console="ps2"],.console-tile[data-console="psp"],.console-tile[data-console="ps3"]{--accent:#398cff;--accent2:#a3c9ff}
+.console-tile[data-console="n64"],.console-tile[data-console="gamecube"],.console-tile[data-console="wii"],.console-tile[data-console="ds"],.console-tile[data-console="gba"],.console-tile[data-console="snes"],.console-tile[data-console="nes"]{--accent:#a17cff;--accent2:#d6c5ff}
+.console-tile[data-console="sega"],.console-tile[data-console="segacd"]{--accent:#36d8c2;--accent2:#a6fff0}
+.console-tile[data-console="arcade"]{--accent:#ffad57;--accent2:#ffe0a8}
+.console-tile[data-console="pc"]{--accent:#93a8c2;--accent2:#e0edff}
+.hero{min-height:330px;margin:0 0 29px;border:1px solid #8bcfff1c;border-radius:24px;background:linear-gradient(100deg,#07101ff5 0%,#09182bc9 48%,#08182c50 100%);box-shadow:0 20px 55px #0006}
+.hero:after{background:linear-gradient(90deg,#06101df2 0%,#06101dbd 48%,#06101d35 100%),linear-gradient(0deg,#050914e8,transparent 75%)}
+.hero:before{filter:blur(2px) saturate(1.1);transform:scale(1.04)}
+.eyebrow{color:#6ddcff;letter-spacing:2.4px}
+h1{font-size:clamp(30px,3.5vw,52px);text-shadow:0 6px 32px #0008}
+.primary{background:linear-gradient(115deg,#f5fbff,#b6e4ff);box-shadow:0 8px 25px #45baff33}
+.secondary{background:#ffffff0d;border-color:#9bcfff38}
+.section-title{letter-spacing:-.3px}
+.game-card{border-color:#ffffff12;background:#0e1a2b;box-shadow:0 14px 32px #0007}
+.game-card.selected,.game-card:focus-visible{border-color:#91dfff;box-shadow:0 0 0 2px #55baff55,0 20px 42px #0009,0 0 28px #219bff28}
+.catalog-card{background:#0c1728;border-color:#8ccfff1a}
+@keyframes softFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.console-tile.active .console-art{animation:softFloat 4s ease-in-out infinite}
+@media(max-width:650px){main{padding:16px 13px 38px}.showroom-head{align-items:start}.showroom-sub{max-width:245px;line-height:1.5}.console-stage{gap:11px;padding-bottom:21px}.console-tile{flex-basis:175px;height:174px;border-radius:17px}.console-art{inset:0 0 32px}.console-name{font-size:11px;left:12px;bottom:23px}.console-sub{left:12px;bottom:9px;font-size:8px}.console-count{right:10px;bottom:13px}.hero{min-height:260px;margin-bottom:22px;padding:20px}.hero-copy{max-width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
 </style>
 </head>
 <body>
@@ -56,6 +106,8 @@ footer{text-align:center;color:#8392a9;font-size:10px;padding:30px 10px;border-t
 <div class="top-actions"><button class="round hide-mobile" id="recentBtn" title="Recentes" aria-label="Recentes">◷</button><button class="round" id="searchBtn" title="Buscar" aria-label="Buscar">⌕</button><button class="round hide-mobile" id="helpBtn" title="Como jogar" aria-label="Como jogar">ⓘ</button><span class="clock" id="clock">--:--</span><span class="battery">● ONLINE</span></div>
 </div></header>
 <main>
+<section class="showroom-head"><div><div class="showroom-kicker">RETROBOX · UNIVERSOS</div><h2 class="showroom-title">Escolha seu console</h2><div class="showroom-sub">Explore gerações de jogos em uma experiência imersiva.</div></div><div class="showroom-counter" id="consoleCounter">CONSOLES</div></section>
+<nav class="console-stage" id="consoleStage" aria-label="Seleção de consoles"></nav>
 <nav class="category-strip" id="categories" aria-label="Categorias de jogos"></nav>
 <section class="hero" id="hero"><div class="hero-copy"><div class="eyebrow" id="heroKicker">DESTAQUE · RETROBOX</div><h1 id="heroTitle">Carregando sua coleção...</h1><p class="hero-desc" id="heroDesc">Um fliperama inteiro esperando por você.</p><div class="hero-meta"><span class="status" id="heroStatus">CATÁLOGO</span><span id="heroCategory"></span></div><div class="hero-buttons"><button class="primary" id="playFeatured">▶ JOGAR AGORA</button><button class="secondary" id="saveFeatured">＋ ADICIONAR À BIBLIOTECA</button></div></div></section>
 <section id="galleryView">
@@ -83,7 +135,7 @@ let games=[],art={},categories=[],activeCategory='all',view='gallery',selected=0
 const consoleGroups=[{"id":"ps1","name":"PlayStation","sub":"PS1","ids":["crash-bash-online","crash-team-racing","gran-turismo-2","grand-theft-auto-2","pepsiman","tomb-raider","wipeout","legend-of-legaia","silent-hill-origins"]},{"id":"ps2","name":"PlayStation 2","sub":"PS2","ids":["god-of-war-ii-gran-turismo-4","dragon-ball-z-budokai-tenkaichi-3","grand-theft-auto-iii","grand-theft-auto-vice-city","ratchet-clank","fifa-street-2","need-for-speed-most-wanted","need-for-speed-underground-2","pro-evolution-soccer-6","tekken-5-dark-resurrection","harry-potter-and-the-chamber-of-secrets"]},{"id":"psp","name":"PlayStation Portable","sub":"PSP","ids":["god-of-war-chains-of-olympus-ghost-of-sparta","grand-theft-auto-chinatown-wars","hot-shots-tennis","silent-hill-origins"]},{"id":"ps3","name":"PlayStation 3","sub":"PS3","ids":["skate-3","gta-v"]},{"id":"ds","name":"Nintendo DS","sub":"NDS","ids":["grand-theft-auto-chinatown-wars"]},{"id":"n64","name":"Nintendo 64","sub":"N64","ids":["diddy-kong-racing","goldeneye-007","perfect-dark","super-mario-64","super-smash-bros"]},{"id":"gamecube","name":"GameCube","sub":"GAMECUBE","ids":["animal-crossing","pikmin","star-fox-adventures","super-mario-sunshine","the-legend-of-zelda-twilight-princess"]},{"id":"wii","name":"Nintendo Wii","sub":"WII","ids":["mario-kart-wii","new-super-mario-bros-wii","super-mario-galaxy","the-legend-of-zelda-twilight-princess"]},{"id":"gba","name":"Game Boy Advance","sub":"GBA","ids":["poke-mon-emerald","golden-sun","kingdom-hearts-chain-of-memories","apotris"]},{"id":"snes","name":"Super Nintendo","sub":"SNES","ids":["the-legend-of-zelda-a-link-to-the-past","super-mario-kart","nhl-94"]},{"id":"nes","name":"Nintendo Entertainment System","sub":"NES","ids":["zelda-ii-the-adventure-of-link","battle-city","bubble-bobble"]},{"id":"sega","name":"Mega Drive","sub":"MEGA DRIVE","ids":["sonic-the-hedgehog","sonic-the-hedgehog-2","road-rash"]},{"id":"segacd","name":"Sega CD","sub":"SEGA CD","ids":["sonic-cd"]},{"id":"arcade","name":"Arcade","sub":"ARCADE","ids":["daytona-usa","pacman","xgalaga","bubble-bobble","sonic-the-fighters","battle-city"]}];
 const consoleIcons={all:'✦',ps1:'🎮',ps2:'🎮',psp:'🎮',ps3:'🎮',ds:'🎮',n64:'🕹',gamecube:'🎮',wii:'🎮',gba:'🕹',snes:'🎮',nes:'🎮',sega:'🎮',segacd:'🎮',arcade:'👾',pc:'💻'};
 const consoleColors={all:'#1689df',ps1:'#344d9a',ps2:'#273c86',psp:'#2778a9',ps3:'#252c49',ds:'#348a9a',n64:'#c34d37',gamecube:'#7950a4',wii:'#3185b5',gba:'#4b9a62',snes:'#7656bb',nes:'#c34b45',sega:'#3276b9',segacd:'#428e86',arcade:'#c06a29',pc:'#596579'};
-function groupFor(g){if(activeCategory!=='all'&&activeCategory!=='pc'&&consoleGroups.find(p=>p.id===activeCategory)?.ids.includes(g.id))return activeCategory;for(const p of consoleGroups)if(p.ids.includes(g.id))return p.id;return 'pc'}
+function groupFor(g){for(const p of consoleGroups)if(p.ids.includes(g.id))return p.id;return 'pc'}
 function platformName(id){return consoleGroups.find(p=>p.id===id)?.name||(id==='pc'?'PC & Browser':'Todos os jogos')}
 const getArt=g=>art[g.id]?.url||art[g.id]?.fallbackUrl||null;
 const getPlay=g=>(g.ports||[]).find(p=>typeof p.play==='string'&&/^https?:\/\//.test(p.play))?.play||null;
@@ -95,6 +147,43 @@ function categoryName(id){return id==='all'?'Todos':platformName(id)}
 function setBackground(g){const url=g?getArt(g):null;$('backdrop').style.backgroundImage=url?'linear-gradient(120deg,#101a2cbb,#080d19bb),url("'+url+'")':'radial-gradient(ellipse at 75% 20%,#27466a 0,transparent 42%),linear-gradient(120deg,#111a2c,#080d19 70%)';$('hero').style.setProperty('--hero-art',url?'url("'+url+'")':'none')}
 function getList(){let list=games.filter(g=>(activeCategory==='all'||(activeCategory==='pc'?!consoleGroups.some(p=>p.ids.includes(g.id)):!!consoleGroups.find(p=>p.id===activeCategory)?.ids.includes(g.id)))&&(!search||g.title.toLocaleLowerCase('pt-BR').includes(search)));if(view==='library')list=list.filter(g=>saved().includes(g.id));if(view==='recent'){const ids=recent();list=ids.map(id=>games.find(g=>g.id===id)).filter(Boolean).filter(g=>!search||g.title.toLocaleLowerCase('pt-BR').includes(search))}return list}
 function makeCard(g,i,compact=false){const b=document.createElement('button');b.type='button';b.className='game-card';b.dataset.index=i;b.setAttribute('aria-label',g.title+(getPlay(g)?', disponível para jogar':''));const url=getArt(g);if(url){const im=document.createElement('img');im.src=url;im.alt=g.title;im.loading=i<5?'eager':'lazy';im.onerror=()=>{im.remove();const f=document.createElement('div');f.className='card-fallback';f.textContent=g.title;b.prepend(f)};b.append(im)}else{const f=document.createElement('div');f.className='card-fallback';f.textContent=g.title;b.append(f)}const badge=document.createElement('span');badge.className='card-badge';badge.textContent=getPlay(g)?'▶ JOGÁVEL':'CATÁLOGO';const shade=document.createElement('span');shade.className='card-shade';const title=document.createElement('span');title.className='card-title';title.textContent=g.title;const sub=document.createElement('span');sub.className='card-sub';sub.textContent=platformName(groupFor(g));shade.append(title,sub);b.append(badge,shade);b.onclick=()=>selectGame(g);b.ondblclick=()=>launch(g);return b}
+function consoleSvg(id){
+ const shapes={
+ all:'<path d="M62 55 L88 30 Q95 24 104 28 L157 46 Q165 50 160 59 L145 91 Q141 98 132 95 L68 75 Q57 71 62 55Z" fill="url(#body)"/><path d="M84 53h22M95 42v22" stroke="#dff6ff" stroke-width="5" stroke-linecap="round"/><circle cx="132" cy="59" r="5" fill="#dff6ff"/>',
+ ps1:'<path d="M48 65 L71 39 Q76 34 85 36 L169 53 Q179 56 174 66 L159 93 Q155 100 145 97 L57 81 Q43 78 48 65Z" fill="url(#body)"/><path d="M65 63 L151 78" stroke="#9fc9ff" stroke-width="3" opacity=".55"/><circle cx="155" cy="63" r="5" fill="#d7eaff"/>',
+ ps2:'<path d="M64 25 L154 25 Q163 25 163 35 L163 92 Q163 101 154 101 L64 101 Q55 101 55 92 L55 35 Q55 25 64 25Z" fill="url(#body)"/><path d="M67 37h84M67 88h84" stroke="#9ec8ff" stroke-width="3" opacity=".6"/><circle cx="144" cy="77" r="4" fill="#a9d4ff"/>',
+ psp:'<path d="M38 47 Q42 34 57 34 H165 Q180 34 184 47 L191 80 Q194 93 180 95 H42 Q28 93 31 80Z" fill="url(#body)"/><rect x="82" y="44" width="61" height="39" rx="4" fill="#07101d" stroke="#9bcfff" stroke-width="3"/><path d="M52 63h17m-8-8v16" stroke="#d9edff" stroke-width="4" stroke-linecap="round"/><circle cx="164" cy="59" r="4" fill="#d8f3ff"/>',
+ ps3:'<path d="M60 25 Q65 17 74 21 L159 38 Q170 41 166 52 L149 96 Q145 105 135 101 L50 83 Q40 80 44 69Z" fill="url(#body)"/><path d="M63 37l87 19" stroke="#a8d0ff" stroke-width="3" opacity=".5"/>',
+ ds:'<rect x="70" y="20" width="92" height="82" rx="13" fill="url(#body)"/><rect x="81" y="29" width="70" height="29" rx="4" fill="#07101d" stroke="#b3e9ff" stroke-width="2"/><rect x="81" y="64" width="70" height="29" rx="4" fill="#07101d" stroke="#b3e9ff" stroke-width="2"/><circle cx="91" cy="78" r="4" fill="#d7f5ff"/><circle cx="140" cy="78" r="4" fill="#d7f5ff"/>',
+ n64:'<path d="M45 53 Q45 39 60 39 H159 Q174 39 174 53 L165 90 Q162 100 150 100 H69 Q57 100 54 90Z" fill="url(#body)"/><path d="M84 55h50v28H84z" fill="#101a2b" stroke="#d7c8ff" stroke-width="3"/><path d="M109 83v12" stroke="#d7c8ff" stroke-width="5"/>',
+ gamecube:'<path d="M64 31 L150 31 Q164 31 164 45 V89 Q164 102 150 102 H64 Q50 102 50 89 V45 Q50 31 64 31Z" fill="url(#body)"/><path d="M76 42h62v48H76z" fill="#101729" stroke="#d4c6ff" stroke-width="3"/><circle cx="107" cy="66" r="9" fill="#7e64bd"/>',
+ wii:'<path d="M80 18 Q80 14 87 14 H137 Q144 14 144 22 V105 H80Z" fill="url(#body)"/><path d="M88 26h48M88 95h48" stroke="#e5d8ff" stroke-width="3" opacity=".65"/>',
+ gba:'<path d="M42 46 Q46 34 60 34 H163 Q177 34 181 46 L187 79 Q190 94 174 96 H49 Q33 94 36 79Z" fill="url(#body)"/><rect x="82" y="43" width="59" height="36" rx="4" fill="#07101d" stroke="#d7ffe2" stroke-width="3"/><path d="M54 63h18m-9-9v18" stroke="#d7ffe2" stroke-width="4" stroke-linecap="round"/>',
+ snes:'<path d="M45 48 Q45 38 57 38 H164 Q176 38 176 48 V88 Q176 98 164 98 H57 Q45 98 45 88Z" fill="url(#body)"/><path d="M70 51h80v32H70z" fill="#111b2c" stroke="#dfd0ff" stroke-width="3"/><circle cx="60" cy="68" r="5" fill="#e5d8ff"/>',
+ nes:'<path d="M42 43 L167 43 Q179 43 179 55 V87 Q179 99 167 99 H42 Q30 99 30 87 V55 Q30 43 42 43Z" fill="url(#body)"/><path d="M45 52h118v31H45z" fill="#101729" stroke="#ffe0e0" stroke-width="3"/><rect x="77" y="58" width="52" height="18" rx="3" fill="#bfc8d5"/>',
+ sega:'<path d="M39 51 Q43 35 60 35 H163 Q179 35 183 51 L174 89 Q171 99 157 99 H65 Q51 99 48 89Z" fill="url(#body)"/><ellipse cx="111" cy="66" rx="37" ry="17" fill="#111827" stroke="#b4fff0" stroke-width="3"/><path d="M75 66h72" stroke="#b4fff0" stroke-width="2"/>',
+ segacd:'<path d="M48 51 Q52 38 65 38 H160 Q174 38 177 51 L169 91 H56Z" fill="url(#body)"/><ellipse cx="111" cy="66" rx="31" ry="16" fill="#111827" stroke="#b4fff0" stroke-width="3"/><circle cx="111" cy="66" r="7" fill="#8ef7e4"/>',
+ arcade:'<path d="M76 18h68l13 90H63Z" fill="url(#body)"/><path d="M83 28h54l5 36H78Z" fill="#101827" stroke="#ffe1b8" stroke-width="3"/><path d="M88 75h44" stroke="#ffe1b8" stroke-width="4"/><circle cx="109" cy="86" r="6" fill="#ffbd70"/>',
+ pc:'<rect x="66" y="18" width="96" height="83" rx="8" fill="url(#body)"/><rect x="76" y="28" width="76" height="52" rx="4" fill="#081322" stroke="#dbeaff" stroke-width="3"/><path d="M100 88h28m-14-8v8" stroke="#dbeaff" stroke-width="4"/>'
+ };
+ return '<svg viewBox="0 0 220 125" role="img" aria-hidden="true"><defs><linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9f5ff"/><stop offset=".24" stop-color="#829bb9"/><stop offset=".55" stop-color="#33445f"/><stop offset="1" stop-color="#111c2d"/></linearGradient></defs><ellipse cx="110" cy="107" rx="76" ry="8" fill="#000" opacity=".4"/>'+ (shapes[id]||shapes.all)+'</svg>';
+}
+function renderConsoleStage(){
+ const root=$('consoleStage');if(!root)return;root.replaceChildren();
+ const counts={all:games.length,pc:games.filter(g=>!consoleGroups.some(p=>p.ids.includes(g.id))).length};
+ consoleGroups.forEach(p=>counts[p.id]=games.filter(g=>p.ids.includes(g.id)).length);
+ const items=[{id:'all',name:'Todos os jogos',sub:'COLEÇÃO COMPLETA'},...consoleGroups.filter(p=>counts[p.id]>0),{id:'pc',name:'PC & Browser',sub:'JOGOS DE NAVEGADOR'}];
+ $('consoleCounter').textContent=(items.length-1)+' PLATAFORMAS';
+ items.forEach(c=>{
+  const b=document.createElement('button');b.type='button';b.className='console-tile'+(activeCategory===c.id?' active':'');b.dataset.console=c.id;b.setAttribute('aria-pressed',String(activeCategory===c.id));
+  const art=document.createElement('span');art.className='console-art';art.innerHTML=consoleSvg(c.id);
+  const name=document.createElement('span');name.className='console-name';name.textContent=c.name;
+  const sub=document.createElement('span');sub.className='console-sub';sub.textContent=c.sub||c.name;
+  const count=document.createElement('span');count.className='console-count';count.textContent=(counts[c.id]||0)+' jogos';
+  b.append(art,name,sub,count);b.onclick=()=>{activeCategory=c.id;selected=0;view='gallery';render()};root.append(b);
+ });
+}
+
 function renderCategories(){
  const root=$('categories');root.replaceChildren();
  const counts={all:games.length,pc:games.filter(g=>!consoleGroups.some(p=>p.ids.includes(g.id))).length};consoleGroups.forEach(p=>counts[p.id]=games.filter(g=>p.ids.includes(g.id)).length);
@@ -109,7 +198,7 @@ function selectGame(g){const idx=filtered.findIndex(x=>x.id===g.id);selected=Mat
 function updateHero(g){if(!g)return;dialogGame=g;setBackground(g);$('heroKicker').textContent=(activeCategory==='all'?'DESTAQUE':platformName(groupFor(g))).toUpperCase()+' · RETROBOX';$('heroTitle').textContent=g.title;$('heroDesc').textContent='Jogo catalogado para '+platformName(groupFor(g))+'. Confira a disponibilidade do link antes de iniciar.';$('heroCategory').textContent=platformName(groupFor(g));$('heroStatus').textContent=getPlay(g)?'PRONTO PARA JOGAR':'NO CATÁLOGO';$('playFeatured').disabled=!getPlay(g);$('playFeatured').style.opacity=getPlay(g)?'1':'.45';$('playFeatured').textContent=getPlay(g)?'▶ JOGAR AGORA':'INDISPONÍVEL';const isSaved=saved().includes(g.id);$('saveFeatured').textContent=isSaved?'✓ NA BIBLIOTECA':'＋ ADICIONAR À BIBLIOTECA'}
 function renderShelves(){const picks=filtered.slice(0,18);$('shelf').replaceChildren(...picks.map((g,i)=>makeCard(g,i)));$('shelfCount').textContent=filtered.length+' JOGOS';const extra=games.filter(g=>getPlay(g)&&!picks.some(p=>p.id===g.id)).slice(0,16);$('moreShelf').replaceChildren(...extra.map((g,i)=>makeCard(g,i,true)));$('shelfTitle').textContent=view==='recent'?'Jogados recentemente':view==='library'?'Sua biblioteca':activeCategory==='all'?'Destaques para jogar':platformName(activeCategory);if(filtered.length){selected=Math.min(selected,filtered.length-1);updateHero(filtered[selected])}else{$('heroTitle').textContent='Nenhum jogo encontrado';$('heroDesc').textContent='Experimente outra categoria ou termo de busca.';$('playFeatured').disabled=true;$('saveFeatured').disabled=true;setBackground(null)}}
 function renderCatalog(){const grid=$('catalogGrid');grid.replaceChildren();filtered.forEach(g=>{const b=document.createElement('button');b.className='catalog-card';b.type='button';const box=document.createElement('span');box.className='catalog-cover';const url=getArt(g);if(url){const im=document.createElement('img');im.src=url;im.alt=g.title;im.loading='lazy';im.onerror=()=>{im.remove();box.textContent=g.title};box.append(im)}else box.textContent=g.title;const name=document.createElement('span');name.className='catalog-name';name.textContent=g.title;const state=document.createElement('span');state.className='catalog-state';state.textContent=getPlay(g)?'● LINK CADASTRADO':'○ SEM LINK DIRETO';b.append(box,name,state);b.onclick=()=>{updateHero(g);launch(g)};grid.append(b)});$('empty').style.display=filtered.length?'none':'block';$('catalogCount').textContent=filtered.length+' TÍTULOS';$('catalogTitle').textContent=view==='library'?'Minha biblioteca':view==='recent'?'Recentes':'Galeria de jogos'}
-function render(){filtered=getList();document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.view===(view==='recent'?'gallery':view)));document.querySelectorAll('.category').forEach(b=>b.classList.toggle('active',b.dataset.id===activeCategory));$('galleryView').style.display=view==='gallery'?'block':'none';$('catalogView').classList.toggle('visible',view!=='gallery');if(view==='gallery')renderShelves();else renderCatalog()}
+function render(){filtered=getList();document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.view===(view==='recent'?'gallery':view)));document.querySelectorAll('.category').forEach(b=>b.classList.toggle('active',b.dataset.id===activeCategory));renderConsoleStage();$('galleryView').style.display=view==='gallery'?'block':'none';$('catalogView').classList.toggle('visible',view!=='gallery');if(view==='gallery')renderShelves();else renderCatalog()}
 function addRecent(g){let ids=recent().filter(id=>id!==g.id);ids.unshift(g.id);try{localStorage.setItem('retrobox-recent',JSON.stringify(ids.slice(0,40)))}catch{}}
 function launch(g){const url=getPlay(g);if(!url){notify('Este título ainda não possui um link direto para jogar.');return}addRecent(g);window.open(url,'_blank','noopener,noreferrer');notify('Abrindo '+g.title)}
 function toggleSaved(g){let ids=saved();if(ids.includes(g.id)){ids=ids.filter(id=>id!==g.id);notify('Removido da biblioteca')}else{ids.push(g.id);notify('Adicionado à biblioteca')}saveIds(ids);updateHero(g);if(view==='library')render()}
@@ -148,7 +237,7 @@ document.addEventListener('keydown', e => {
 });
 // D-pad / gamepad support
 const padPrev={};function pollGamepad(){const pads=navigator.getGamepads?.()||[];const p=pads[0];if(p){[[14,'ArrowLeft'],[15,'ArrowRight'],[12,'ArrowUp'],[13,'ArrowDown'],[0,'Enter']].forEach(([i,key])=>{const pressed=!!p.buttons[i]?.pressed;if(pressed&&!padPrev[i])document.dispatchEvent(new KeyboardEvent('keydown',{key}));padPrev[i]=pressed})}requestAnimationFrame(pollGamepad)}if('getGamepads'in navigator)requestAnimationFrame(pollGamepad);
-async function init(){try{const [c,a]=await Promise.all([fetch(DATA+'browser-ports.json'),fetch(DATA+'all-art.json')]);if(!c.ok||!a.ok)throw Error('Não foi possível carregar os dados do catálogo.');const d=await c.json();art=await a.json();games=d.games||[];categories=d.categories||[];if(!games.length)throw Error('Catálogo vazio.');renderCategories();render();}catch(err){$('heroTitle').textContent='Falha ao carregar o catálogo';$('heroDesc').textContent=err.message;console.error(err)}}
+async function init(){try{const [c,a]=await Promise.all([fetch(DATA+'browser-ports.json'),fetch(DATA+'all-art.json')]);if(!c.ok||!a.ok)throw Error('Não foi possível carregar os dados do catálogo.');const d=await c.json();art=await a.json();games=d.games||[];categories=d.categories||[];if(!games.length)throw Error('Catálogo vazio.');renderCategories();renderConsoleStage();render();}catch(err){$('heroTitle').textContent='Falha ao carregar o catálogo';$('heroDesc').textContent=err.message;console.error(err)}}
 init();
 })();
 </script>
