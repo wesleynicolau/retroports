@@ -3085,7 +3085,7 @@
       "sources": [
         "ultimate"
       ],
-      "playable": true,
+      "playable": false,
       "hasSource": false,
       "ports": [
         {
@@ -3096,7 +3096,9 @@
           "origin": "ultimate"
         }
       ],
-      "id": "crash-team-racing"
+      "id": "crash-team-racing",
+      "requiresUserFiles": true,
+      "availability": "requires-licensed-disc-image"
     },
     {
       "title": "Crash Team Racing Turbocharged",
