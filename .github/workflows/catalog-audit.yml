@@ -1,5 +1,10 @@
 name: RetroBox catalog audit
 on:
+  push:
+    paths:
+      - 'data/browser-ports.json'
+      - 'scripts/audit-catalog.mjs'
+      - '.github/workflows/catalog-audit.yml'
   workflow_dispatch:
   schedule:
     - cron: "23 7 * * 1"
