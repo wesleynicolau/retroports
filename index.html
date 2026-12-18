@@ -96,6 +96,34 @@ h1{font-size:clamp(30px,3.5vw,52px);text-shadow:0 6px 32px #0008}
 @media(max-width:650px){main{padding:16px 13px 38px}.showroom-head{align-items:start}.showroom-sub{max-width:245px;line-height:1.5}.console-stage{gap:11px;padding-bottom:21px}.console-tile{flex-basis:175px;height:174px;border-radius:17px}.console-art{inset:0 0 32px}.console-name{font-size:11px;left:12px;bottom:23px}.console-sub{left:12px;bottom:9px;font-size:8px}.console-count{right:10px;bottom:13px}.hero{min-height:260px;margin-bottom:22px;padding:20px}.hero-copy{max-width:100%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 
+
+/* INTEGRATED PLAYER + MOBILE FIRST */
+#gamePanel{padding:clamp(8px,2vw,22px);background:#020611f5;backdrop-filter:blur(18px)}
+.player-dialog{width:min(1500px,98vw);height:min(94dvh,1000px);display:flex;flex-direction:column;background:#081321;border-color:#5bbdff35}
+.player-head{min-height:58px;padding:11px 16px;background:#0b192b;border-bottom:1px solid #8bcfff20}
+.player-live{font-size:9px;letter-spacing:1.6px;color:#66d9ff;font-weight:800;margin-right:10px}
+.player-frame-wrap{position:relative;flex:1;min-height:180px;background:#02050b;overflow:hidden}
+#gameFrame{position:absolute;inset:0;width:100%;height:100%;border:0;background:#02050b}
+.player-loading{position:absolute;inset:0;z-index:1;display:grid;place-items:center;color:#b9d8f2;font-size:13px;pointer-events:none;background:radial-gradient(ellipse,#102944,#02050b 70%)}
+.player-note{padding:8px 16px;color:#9db3ca;font-size:11px;min-height:32px}
+.player-dialog .dialog-actions{padding:8px 16px 13px;justify-content:flex-end;border-top:1px solid #8bcfff18}
+.player-dialog .dialog-actions button{font-size:10px}
+@media(max-width:700px){
+ #gamePanel{padding:0;align-items:stretch}
+ .player-dialog{width:100%;height:100dvh;max-height:100dvh;border:0;border-radius:0}
+ .player-head{min-height:54px;padding:8px 11px;gap:8px}
+ .player-head .dialog-title{font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .player-live{display:none}
+ .player-head button{padding:8px 11px;font-size:10px;white-space:nowrap}
+ .player-frame-wrap{min-height:0;flex:1}
+ .player-note{font-size:10px;padding:7px 11px;min-height:29px}
+ .player-dialog .dialog-actions{padding:8px 11px calc(10px + env(safe-area-inset-bottom));gap:7px}
+ .player-dialog .dialog-actions button{flex:1;padding:11px 8px;font-size:9px}
+}
+@media(orientation:landscape) and (max-height:500px) and (max-width:950px){
+ .player-head{min-height:42px}.player-note{display:none}.player-dialog .dialog-actions{padding:5px 10px}
+}
+
 </style>
 </head>
 <body>
@@ -124,7 +152,7 @@ h1{font-size:clamp(30px,3.5vw,52px);text-shadow:0 6px 32px #0008}
 </main>
 <div id="notice" role="status" aria-live="polite"></div>
 <div id="searchPanel" role="dialog" aria-modal="true" aria-label="Buscar jogos"><div class="search-box"><div class="section-head"><h2 class="section-title">Encontrar um jogo</h2><button class="secondary" id="closeSearch">FECHAR ✕</button></div><input class="search" id="globalSearch" type="search" placeholder="Digite o nome do jogo..." autocomplete="off"></div></div>
-<div id="gamePanel" role="dialog" aria-modal="true" aria-label="Detalhes do jogo"><div class="game-dialog"><div class="dialog-head"><div class="dialog-title" id="dialogTitle">Jogo</div><button id="closeGame">FECHAR ✕</button></div><div class="dialog-body" id="dialogBody"></div><div class="dialog-actions"><a class="primary" id="dialogPlay" href="#" target="_blank" rel="noopener noreferrer">▶ ABRIR JOGO</a><button class="secondary" id="dialogSave">＋ BIBLIOTECA</button></div></div></div>
+<div id="gamePanel" role="dialog" aria-modal="true" aria-label="Jogador RetroBox"><div class="game-dialog player-dialog"><div class="dialog-head player-head"><div class="dialog-title" id="dialogTitle">Jogo</div><span class="player-live">RETROBOX PLAYER</span><button id="closeGame">FECHAR ✕</button></div><div class="player-frame-wrap" id="playerFrameWrap"><div class="player-loading" id="playerLoading">Preparando seu jogo...</div><iframe id="gameFrame" title="Jogo em execução no RetroBox" src="about:blank" allow="autoplay; fullscreen; gamepad; clipboard-read; clipboard-write" allowfullscreen loading="eager" referrerpolicy="strict-origin- origin"></iframe></div><div class="dialog-body player-note" id="dialogBody">O jogo está sendo carregado dentro do RetroBox.</div><div class="dialog-actions"><button class="primary" id="dialogPlay" type="button">↗ ABRIR FORA DO RETROBOX</button><button class="secondary" id="dialogSave">＋ BIBLIOTECA</button></div></div></div>
 <script>
 (()=>{
 'use strict';
@@ -200,7 +228,7 @@ function renderShelves(){const picks=filtered.slice(0,18);$('shelf').replaceChil
 function renderCatalog(){const grid=$('catalogGrid');grid.replaceChildren();filtered.forEach(g=>{const b=document.createElement('button');b.className='catalog-card';b.type='button';const box=document.createElement('span');box.className='catalog-cover';const url=getArt(g);if(url){const im=document.createElement('img');im.src=url;im.alt=g.title;im.loading='lazy';im.onerror=()=>{im.remove();box.textContent=g.title};box.append(im)}else box.textContent=g.title;const name=document.createElement('span');name.className='catalog-name';name.textContent=g.title;const state=document.createElement('span');state.className='catalog-state';state.textContent=getPlay(g)?'● LINK CADASTRADO':'○ SEM LINK DIRETO';b.append(box,name,state);b.onclick=()=>{updateHero(g);launch(g)};grid.append(b)});$('empty').style.display=filtered.length?'none':'block';$('catalogCount').textContent=filtered.length+' TÍTULOS';$('catalogTitle').textContent=view==='library'?'Minha biblioteca':view==='recent'?'Recentes':'Galeria de jogos'}
 function render(){filtered=getList();document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.view===(view==='recent'?'gallery':view)));document.querySelectorAll('.category').forEach(b=>b.classList.toggle('active',b.dataset.id===activeCategory));renderConsoleStage();$('galleryView').style.display=view==='gallery'?'block':'none';$('catalogView').classList.toggle('visible',view!=='gallery');if(view==='gallery')renderShelves();else renderCatalog()}
 function addRecent(g){let ids=recent().filter(id=>id!==g.id);ids.unshift(g.id);try{localStorage.setItem('retrobox-recent',JSON.stringify(ids.slice(0,40)))}catch{}}
-function launch(g){const url=getPlay(g);if(!url){notify('Este título ainda não possui um link direto para jogar.');return}addRecent(g);window.open(url,'_blank','noopener,noreferrer');notify('Abrindo '+g.title)}
+function launch(g){const url=getPlay(g);if(!url){notify('Este título ainda não possui um link direto para jogar.');return}openPlayer(g,url)}
 function toggleSaved(g){let ids=saved();if(ids.includes(g.id)){ids=ids.filter(id=>id!==g.id);notify('Removido da biblioteca')}else{ids.push(g.id);notify('Adicionado à biblioteca')}saveIds(ids);updateHero(g);if(view==='library')render()}
 function openSearch(){ $('searchPanel').classList.add('open');$('globalSearch').value=search;$('globalSearch').focus()}
 function closeSearch(){ $('searchPanel').classList.remove('open')}
@@ -211,14 +239,17 @@ $('recentBtn').onclick=showRecent;$('searchBtn').onclick=openSearch;$('helpBtn')
 $('globalSearch').oninput=e=>{search=e.target.value.trim().toLocaleLowerCase('pt-BR');view='gallery';activeCategory='all';render()};
 $('inlineSearch').oninput=e=>{search=e.target.value.trim().toLocaleLowerCase('pt-BR');view='library';render()};
 $('playFeatured').onclick=()=>dialogGame&&launch(dialogGame);$('saveFeatured').onclick=()=>dialogGame&&toggleSaved(dialogGame);
-$('closeGame').onclick=()=>$('gamePanel').classList.remove('open');$('gamePanel').onclick=e=>{if(e.target===$('gamePanel'))$('gamePanel').classList.remove('open')};
+function closePlayer(){ $('gamePanel').classList.remove('open');const frame=$('gameFrame');frame.src='about:blank';$('playerLoading').style.display='grid';}
+function openPlayer(g,url){dialogGame=g;addRecent(g);$('dialogTitle').textContent=g.title;$('dialogBody').textContent='Se o site do jogo permitir incorporação, ele será executado aqui dentro do RetroBox. Alguns ports bloqueiam players incorporados; nesse caso use “Abrir fora do RetroBox”.';$('dialogSave').textContent=saved().includes(g.id)?'✓ NA BIBLIOTECA':'＋ BIBLIOTECA';$('gamePanel').classList.add('open');$('playerLoading').style.display='grid';const frame=$('gameFrame');frame.onload=()=>{$('playerLoading').style.display='none'};frame.src=url;}
+$('closeGame').onclick=closePlayer;$('gamePanel').onclick=e=>{if(e.target===$('gamePanel'))closePlayer()};
+$('dialogPlay').onclick=()=>{const url=dialogGame&&getPlay(dialogGame);if(url)window.open(url,'_blank','noopener,noreferrer')};
 $('dialogSave').onclick=()=>dialogGame&&toggleSaved(dialogGame);
-$('dialogPlay').onclick=e=>{if(!dialogGame||!getPlay(dialogGame)){e.preventDefault();return}addRecent(dialogGame)};
+
 function openDetails(g){dialogGame=g;$('dialogTitle').textContent=g.title;$('dialogBody').textContent=(categories.find(c=>c.id===g.category)?.name||'Jogo')+' · '+(getPlay(g)?'Este port possui um link de execução no navegador.':'Este item ainda não possui link direto para execução.');$('dialogPlay').href=getPlay(g)||'#';$('dialogPlay').style.opacity=getPlay(g)?'1':'.4';$('dialogSave').textContent=saved().includes(g.id)?'✓ NA BIBLIOTECA':'＋ BIBLIOTECA';$('gamePanel').classList.add('open')}
 $('clock').textContent=new Intl.DateTimeFormat('pt-BR',{hour:'2-digit',minute:'2-digit'}).format(new Date());
 document.addEventListener('keydown', e => {
   if ($('searchPanel').classList.contains('open')) { if (e.key === 'Escape') closeSearch(); if (e.key === 'Enter') { search = $('globalSearch').value.trim().toLocaleLowerCase('pt-BR'); $('inlineSearch').value = $('globalSearch').value; view = 'library'; activeCategory = 'all'; closeSearch(); render(); } return; }
-  if ($('gamePanel').classList.contains('open')) { if (e.key === 'Escape') $('gamePanel').classList.remove('open'); return; }
+  if ($('gamePanel').classList.contains('open')) { if (e.key === 'Escape') closePlayer(); return; }
   if (e.key === 'Escape') { view = 'gallery'; render(); return; }
   if (e.key === '/') { e.preventDefault(); openSearch(); return; }
   if (view !== 'gallery') return;
